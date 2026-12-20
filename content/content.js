@@ -219,6 +219,29 @@
       user-select: none !important;
       -webkit-user-drag: none !important;
     }
+    /* The browser's default canvas (white, or #121212 in a dark color-scheme) is not part of
+       the blend backdrop, so difference sees transparency where the page sets no background.
+       Multiplying white and then screening black fills only the transparent part with that
+       color and leaves painted pixels as they are. */
+    @media (forced-colors: none) {
+      html > #dp-root .dp-canvas::before,
+      html > #dp-root .dp-canvas::after {
+        all: unset !important;
+        content: '' !important;
+        position: fixed !important;
+        inset: 0 !important;
+        z-index: 2147483645 !important;
+        pointer-events: none !important;
+      }
+      html > #dp-root .dp-canvas::before {
+        background: light-dark(#fff, rgb(255 255 255 / calc(18 / 255))) !important;
+        mix-blend-mode: multiply !important;
+      }
+      html > #dp-root .dp-canvas::after {
+        background: light-dark(transparent, #000) !important;
+        mix-blend-mode: screen !important;
+      }
+    }
     html > #dp-grid {
       position: fixed !important;
       inset: 0 !important;
@@ -420,6 +443,7 @@
       this.id   = id;
       this.el   = null;
       this.img  = null;
+      this.canvas = null;
       this._raf = null;
     }
 
@@ -430,9 +454,15 @@
       this.img.src = imageData.get(this.id) ?? '';
       this.img.draggable = false;
       this.el.appendChild(this.img);
+      this.canvas = document.createElement('div');
+      this.canvas.className = 'dp-canvas';
       this.applyStyle(meta);
       this.bindDrag();
-      parent.appendChild(this.el);
+      this.appendTo(parent);
+    }
+
+    appendTo(parent) {
+      parent.append(this.canvas, this.el);
     }
 
     updateImage() {
@@ -449,6 +479,7 @@
       this.el.style.transform    = `translate(${meta.x}px, ${meta.y}px) scale(${meta.scale})`;
       this.el.style.mixBlendMode = cssBlendMode;
       this.el.style.pointerEvents= meta.locked ? 'none' : 'auto';
+      this.canvas.style.display  = (cssBlendMode === 'difference' && this.el.style.display !== 'none') ? 'contents' : 'none';
       this.el.style.filter       = 'none';
       if (this.img) {
         this.img.style.opacity = String(meta.opacity);
@@ -500,7 +531,7 @@
       });
     }
 
-    destroy() { cancelAnimationFrame(this._raf); this._dragCleanup?.(); this.el?.remove(); }
+    destroy() { cancelAnimationFrame(this._raf); this._dragCleanup?.(); this.canvas?.remove(); this.el?.remove(); }
   }
 
   /* ── Meta helpers ────────────────────────── */
@@ -583,7 +614,7 @@
     if (containerEl) {
       layerMeta.forEach(meta => {
         const layer = layerDOM.get(meta.id);
-        if (layer?.el) containerEl.appendChild(layer.el);
+        if (layer?.el) layer.appendTo(containerEl);
       });
     }
   }
