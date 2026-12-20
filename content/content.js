@@ -16,12 +16,12 @@
 
   const I18N = {
     en: {
-      sectionLayers: 'LAYERS', sectionControls: 'CONTROLS', addLayerTitle: 'Add layer - click, drop, or paste image from clipboard',
-      emptyState: 'Drop, paste from clipboard, or click + to start', labelOpacity: 'Opacity', labelX: 'X', labelY: 'Y',
+      sectionLayers: 'Layers', sectionControls: 'CONTROLS', addLayerTitle: 'Add layer - click, drop, or paste image from clipboard',
+      emptyState: 'You can also drop an image here', labelOpacity: 'Opacity', labelPosition: 'Position', labelX: 'X', labelY: 'Y',
       labelScale: 'Scale', labelLayerName: 'Name', labelBlend: 'Blend', blendNormal: 'Normal', blendDifference: 'Difference',
       blendMultiply: 'Multiply', blendScreen: 'Screen', blendOverlay: 'Overlay', blendHardLight: 'Hard Light',
       blendExclusion: 'Exclusion', blendInvert: 'Invert', btnLock: 'Lock', btnRemove: 'Remove',
-      btnReset: 'Reset', btnCenter: 'Center', btnFitW: 'Fit W', btnGrid: 'Grid', btnAddLayer: 'Add', btnPasteLayer: 'Paste from clipboard',
+      btnReset: 'Reset', btnCenter: 'Center', btnFitW: 'Fit width', btnGrid: 'Grid', btnAddLayer: 'Add image', btnPasteLayer: 'Paste from clipboard',
       btnClearAll: 'Clear all', btnApplyBlendAll: 'Apply to all',
       clearAllTitle: 'Remove all layers', applyBlendAllTitle: 'Apply current blend mode to all layers',
       clearAllConfirm: 'Remove all DiffPixel layers on this site?',
@@ -29,17 +29,17 @@
       hideAllLayersTitle: 'Hide all layers', showAllLayersTitle: 'Show all layers',
       btnScaleHalf: 'Scale 0.5x', btnScaleDouble: 'Scale 2x',
       visShow: 'Show layer', visHide: 'Hide layer', dropHint: 'Drop image to add layer',
-      layerDefault: 'Layer', layerNamePlaceholder: 'Layer name', toggleTheme: 'Toggle light / dark theme',
+      layerDefault: 'Layer', layerNamePlaceholder: 'Layer name',
       clipboardLayerName: 'Clipboard image',
-      themeLight: 'Switch to light theme', themeDark: 'Switch to dark theme',
+      themeLight: 'Switch to light theme', themeDark: 'Switch to dark theme', themeNowLight: 'Theme: Light', themeNowDark: 'Theme: Dark',
       toggleOverlay: 'Enable / disable overlay', overlayLabel: 'Overlay', languageTitle: 'Language', languageAuto: 'Lang: Auto',
-      languageEnglish: 'Lang: EN', languageJapanese: 'Lang: JA', helpTitle: 'Open user manual',
+      languageEnglish: 'Lang: EN', languageJapanese: 'Lang: JA', helpLabel: 'Manual', helpTitle: 'Open user manual',
       collapsePanel: 'Collapse panel', expandPanel: 'Expand panel',
       moveLayerUp: 'Move layer up', moveLayerDown: 'Move layer down',
       xDecrementTitle: 'X -1px (Arrow Left)/ X -10px (Shift + Arrow Left)', xIncrementTitle: 'X +1px (Arrow Right)/ X +10px (Shift + Arrow Right)',
       yDecrementTitle: 'Y -1px (Arrow Up)/ Y -10px (Shift + Arrow Up)', yIncrementTitle: 'Y +1px (Arrow Down)/ Y +10px (Shift + Arrow Down)',
       scaleDecreaseTitle: 'Scale -0.1 (Alt + -)', scaleIncreaseTitle: 'Scale +0.1 (Alt + ;)',
-      scaleHalfTitle: 'Set scale to 0.5x (Alt + ,)', scaleDoubleTitle: 'Set scale to 2x (Alt + .)',
+      scaleHalfTitle: 'Halve the current scale (Alt + , sets it to 0.50x)', scaleDoubleTitle: 'Double the current scale (Alt + . sets it to 2.00x)',
       gridTitle: 'Grid (Alt + G)', gridSizeLabel: 'Grid size',
       btnResetTitle: 'Reset (Alt + 0)', btnCenterTitle: 'Center (Alt + C)', btnFitWTitle: 'Fit Width (Alt + W)',
       shortcutMove: 'Move 1px: Arrow keys; 10px: Shift + Arrow keys',
@@ -50,12 +50,12 @@
     },
     ja: {
       sectionLayers: 'レイヤー', sectionControls: '調整', addLayerTitle: 'レイヤーを追加 - クリック、ドロップ、またはクリップボードから貼り付け',
-      emptyState: '画像をドロップ、クリップボードから貼り付け、または + で開始', labelOpacity: '不透明度', labelX: 'X', labelY: 'Y',
+      emptyState: '画像をここにドロップしても追加できます', labelOpacity: '不透明度', labelPosition: '位置', labelX: 'X', labelY: 'Y',
       labelScale: 'スケール', labelLayerName: '名前', labelBlend: '合成', blendNormal: '通常', blendDifference: '差の絶対値',
       blendMultiply: '乗算', blendScreen: 'スクリーン', blendOverlay: 'オーバーレイ', blendHardLight: 'ハードライト',
       blendExclusion: '除外', blendInvert: '反転', btnLock: '固定', btnRemove: '削除',
       btnReset: 'リセット', btnCenter: '中央', btnFitW: '幅に合わせる', btnGrid: 'グリッド',
-      btnAddLayer: '追加', btnPasteLayer: 'クリップボードから貼り付け',
+      btnAddLayer: '画像を追加', btnPasteLayer: 'クリップボードから貼り付け',
       btnClearAll: '全削除', btnApplyBlendAll: 'すべてに適用',
       clearAllTitle: 'すべてのレイヤーを削除', applyBlendAllTitle: '現在の合成をすべてのレイヤーに適用',
       clearAllConfirm: 'このサイトのDiffPixelレイヤーをすべて削除しますか？',
@@ -63,17 +63,17 @@
       hideAllLayersTitle: 'すべてのレイヤーを非表示', showAllLayersTitle: 'すべてのレイヤーを表示',
       btnScaleHalf: '0.5倍', btnScaleDouble: '2倍',
       visShow: 'レイヤーを表示', visHide: 'レイヤーを非表示', dropHint: '画像をドロップして追加',
-      layerDefault: 'レイヤー', layerNamePlaceholder: 'レイヤー名', toggleTheme: 'ライト / ダークテーマを切り替え',
+      layerDefault: 'レイヤー', layerNamePlaceholder: 'レイヤー名',
       clipboardLayerName: 'クリップボード画像',
-      themeLight: 'ライトテーマに切り替え', themeDark: 'ダークテーマに切り替え',
+      themeLight: 'ライトテーマに切り替え', themeDark: 'ダークテーマに切り替え', themeNowLight: 'テーマ: ライト', themeNowDark: 'テーマ: ダーク',
       toggleOverlay: 'オーバーレイを有効 / 無効にする', overlayLabel: 'オーバーレイ', languageTitle: '表示言語',
-      languageAuto: '言語: 自動', languageEnglish: '言語: EN', languageJapanese: '言語: JA', helpTitle: '操作方法マニュアルを開く',
+      languageAuto: '言語: 自動', languageEnglish: '言語: EN', languageJapanese: '言語: JA', helpLabel: '使い方', helpTitle: '操作方法マニュアルを開く',
       collapsePanel: 'パネルを折りたたむ', expandPanel: 'パネルを展開する',
       moveLayerUp: 'レイヤーを上に移動', moveLayerDown: 'レイヤーを下に移動',
       xDecrementTitle: 'X -1px（←）/ X -10px（Shift + ←）', xIncrementTitle: 'X +1px（→）/ X +10px（Shift + →）',
       yDecrementTitle: 'Y -1px（↑）/ Y -10px（Shift + ↑）', yIncrementTitle: 'Y +1px（↓）/ Y +10px（Shift + ↓）',
       scaleDecreaseTitle: 'スケール -0.1 (Alt + -)', scaleIncreaseTitle: 'スケール +0.1 (Alt + ;)',
-      scaleHalfTitle: 'スケールを0.5倍に設定 (Alt + ,)', scaleDoubleTitle: 'スケールを2倍に設定 (Alt + .)',
+      scaleHalfTitle: '今のスケールを0.5倍にする (Alt + , は0.50xに設定)', scaleDoubleTitle: '今のスケールを2倍にする (Alt + . は2.00xに設定)',
       gridTitle: 'グリッド (Alt + G)', gridSizeLabel: 'グリッドサイズ',
       btnResetTitle: 'リセット (Alt + 0)', btnCenterTitle: '中央寄せ (Alt + C)', btnFitWTitle: '幅に合わせる (Alt + W)',
       shortcutMove: '1px移動: 矢印キー / 10px移動: Shift + 矢印キー',
@@ -173,7 +173,7 @@
   const SCALE_STEP = 0.1;
   const SCALE_STEP_COARSE = 0.01;
   const SCALE_STEP_FINE = 0.001;
-  const MANUAL_URL = 'https://ritastella1128.github.io/DiffPixel/manual.html';
+  const MANUAL_URL = 'https://diffpixel.ritastella.com/manual.html';
   const BASE_STYLE_ID = 'dp-base-style';
   const IMAGE_EXT_BY_MIME = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/gif': 'gif', 'image/bmp': 'bmp' };
   const isEditablePasteTarget = event => {
@@ -307,26 +307,21 @@
     }
   }
 
-  function themeIconSVG(theme) {
-    if (theme === 'light') {
-      return `<svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
-        <circle cx="7.5" cy="7.5" r="3" stroke="currentColor" stroke-width="1.4"/>
-        <line x1="7.5" y1="1" x2="7.5" y2="2.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="7.5" y1="12.5" x2="7.5" y2="14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="1" y1="7.5" x2="2.5" y2="7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="12.5" y1="7.5" x2="14" y2="7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="3.2" y1="3.2" x2="4.2" y2="4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="10.8" y1="10.8" x2="11.8" y2="11.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="11.8" y1="3.2" x2="10.8" y2="4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-        <line x1="4.2" y1="10.8" x2="3.2" y2="11.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-      </svg>`;
-    }
-
-    return `<svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
-      <path d="M11.9 9.2A5 5 0 0 1 5.8 3.1a5.2 5.2 0 1 0 6.1 6.1Z" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/>
-      <path d="M10.5 2.1l.35 1.05 1.05.35-1.05.35-.35 1.05-.35-1.05-1.05-.35 1.05-.35.35-1.05Z" fill="currentColor"/>
-    </svg>`;
-  }
+  const icon = paths => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+  const ICONS = {
+    up:     icon('<path d="m4 10 4-4 4 4"/>'),
+    down:   icon('<path d="m4 6 4 4 4-4"/>'),
+    left:   icon('<path d="m10 4-4 4 4 4"/>'),
+    right:  icon('<path d="m6 4 4 4-4 4"/>'),
+    plus:   icon('<path d="M8 3v10M3 8h10"/>'),
+    minus:  icon('<path d="M3 8h10"/>'),
+    remove: icon('<path d="m4 4 8 8M12 4l-8 8"/>'),
+    locked:   icon('<rect x="3" y="7" width="10" height="7" rx="1.5" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/>'),
+    unlocked: icon('<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 5.8-1"/>'),
+    shown:  icon('<path d="M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8Z"/><circle cx="8" cy="8" r="2"/>'),
+    hidden: icon('<path d="M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8ZM2.5 13.5l11-11"/>'),
+    grid:   icon('<path d="M2 6h12M2 10h12M6 2v12M10 2v12"/>'),
+  };
 
   function sanitizeMeta(m) {
     const blendMode = m.invert === true && (!m.blendMode || m.blendMode === 'normal')
@@ -909,330 +904,159 @@
   const PANEL_WIDTH = 376;
   const PANEL_EDGE_GAP = 18;
 
+  const PANEL_HEADER_HEIGHT = 46;
   const PANEL_CSS = `
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :host { all: initial; font-size: 12px; }
+    :host { all: initial; }
 
     .dp-p {
-      --bg:     #0d0d16; --surf:   #161622; --surf2:  #1e1e2e; --surf3:  #252538;
-      --brd:    #3f4358; --brd-hi: #00d4ff;
-      --acc:    #00d4ff; --acc-d:  #102936;
-      --active-bg: #00d4ff; --active-soft: #113746; --active-brd: #78eeff; --active-fg: #041018;
-      --tx:     #e8eaf0; --tx2:    #c6cede; --tx3:    #919bb0;
-      --dng:    #ff4d6a; --dng-bg: #35131d; --dng-fg: #ffffff; --ok: #00e5a0;
-      --r: 0;
-      --line: 2px;
-      --line-strong: 4px;
-      --sans: -apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
-      --mono: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+      /* Page rules such as * { letter-spacing } reach the host and would be inherited from there */
+      all: initial; display: block; box-sizing: border-box;
+      --bg: #14171f; --surf: #232835; --line: #78829b; --tx: #ffffff;
+      --acc: #7db0ff; --acc-fg: #0a1020; --hover: #323a4c; --dng: #ff8a9c;
       color-scheme: dark;
 
       position: fixed; width: min(${PANEL_WIDTH}px, calc(100vw - 16px));
-      background: var(--bg);
-      border: var(--line-strong) solid var(--brd-hi);
-      border-radius: var(--r);
-      font-family: var(--sans); font-size: 12px; color: var(--tx);
+      background: var(--bg); color: var(--tx);
+      border: 1px solid var(--line); border-radius: 6px;
+      font: 400 13px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', Meiryo, sans-serif;
+      font-variant-numeric: tabular-nums;
       z-index: 2147483647; overflow: hidden; user-select: none;
     }
-
-    /* Light theme */
-    .dp-p.dp-light,
     .dp-p[data-theme="light"] {
-      --bg:    #f2f3f8; --surf:  #ffffff; --surf2: #ebebf5; --surf3: #dfe0ef;
-      --brd:   #9096ad; --brd-hi: #0055cc;
-      --acc:   #0055cc; --acc-d: #dfeaf8;
-      --active-bg: #0055cc; --active-soft: #d9e9ff; --active-brd: #2d7cff; --active-fg: #ffffff;
-      --tx:    #1a1d2e; --tx2:   #39425c; --tx3:   #59627b;
-      --dng:   #d63050; --dng-bg: #ffe3ea; --dng-fg: #ffffff; --ok: #00966a;
+      --bg: #f2f3f8; --surf: #ffffff; --line: #7d859c; --tx: #14171f;
+      --acc: #0055cc; --acc-fg: #ffffff; --hover: #dfe6f5; --dng: #c4213f;
       color-scheme: light;
     }
+    button, input, select { font: inherit; color: inherit; }
+    svg { display: block; flex: none; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 2px solid var(--tx); outline-offset: 2px; }
 
     /* Header */
     .dp-header {
-      display: flex; align-items: center; justify-content: flex-start; gap: 8px;
-      padding: 0 8px; height: 40px;
-      background: var(--surf); border-bottom: var(--line) solid var(--brd-hi);
-      cursor: grab; flex-shrink: 0; touch-action: none;
+      display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 8px 0 12px;
+      background: var(--surf); border-bottom: 1px solid var(--line);
+      cursor: grab; touch-action: none;
     }
     .dp-header:active { cursor: grabbing; }
-    .dp-logo {
-      display: flex; align-items: center; gap: 8px;
-      min-width: max-content; flex: 0 0 auto; padding-right: 16px;
-      border-right: var(--line) solid var(--brd);
-      pointer-events: none;
-    }
-    .dp-logo-img {
-      width: 22px; height: 22px; flex: 0 0 22px;
-      object-fit: contain; display: block;
-    }
-    .dp-logo-fallback {
-      width: 22px; height: 22px; display: block; flex: 0 0 22px;
-    }
-    .dp-logo-tx { font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--tx); white-space: nowrap; }
-    .dp-hbtns { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; margin-left: auto; }
-    .dp-settings, .dp-overlay-actions {
-      display: flex; align-items: center; gap: 5px;
-    }
-    .dp-settings {
-      padding-right: 8px; margin-right: 0;
-      border-right: var(--line) solid var(--brd);
-    }
-    .dp-overlay-actions {
-      padding-left: 0; margin-left: 0;
-    }
-
-    .dp-lang {
-      width: 88px; height: 28px; padding: 0 6px;
-      background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0;
-      color: var(--tx2); font-family: var(--sans); font-size: 10.5px;
-      outline: none; cursor: pointer;
-    }
-    .dp-lang:hover, .dp-lang:focus { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-    .dp-lang option, .dp-sel option { background: var(--surf); color: var(--tx); }
-    .dp-p :where(button, select, input, .dp-addbtn, .dp-li):focus-visible {
-      outline: var(--line-strong) solid var(--active-brd);
-      outline-offset: 2px;
-    }
-
-    .dp-ibtn {
-      display: flex; align-items: center; justify-content: center;
-      width: 28px; height: 28px; background: var(--surf2); border: var(--line) solid var(--brd);
-      border-radius: 0; color: var(--tx2); cursor: pointer; font-size: 11px;
-      transition: background .05s steps(2,end), color .05s steps(2,end), border-color .05s steps(2,end);
-    }
-    .dp-ibtn:hover { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-    .dp-ibtn[aria-pressed="true"] {
-      background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg);
-      outline: var(--line) solid var(--active-brd);
-      outline-offset: -4px;
-    }
-    .dp-help { font-weight: 800; font-size: 12px; }
-
-    /* Toggle */
-    .dp-tog { display: flex; align-items: center; min-width: 36px; min-height: 28px; cursor: pointer; position: relative; }
-    .dp-tog input {
-      position: absolute; width: 1px; height: 1px; margin: 0; padding: 0;
-      opacity: 0; pointer-events: none;
-    }
-    .dp-track {
-      width: 32px; height: 18px; background: var(--surf3);
-      border-radius: 0; border: var(--line) solid var(--brd); position: relative;
-      transition: background .05s steps(2,end), border-color .05s steps(2,end);
-    }
-    .dp-thumb {
-      position: absolute; top: 2px; left: 2px;
-      width: 10px; height: 10px; border-radius: 0; background: var(--tx3);
-      transition: transform .05s steps(2,end), background .05s steps(2,end);
-    }
-    .dp-tog input:checked + .dp-track {
-      background: var(--active-bg); border-color: var(--active-brd);
-    }
-    .dp-tog input:focus-visible + .dp-track {
-      outline: var(--line-strong) solid var(--active-brd);
-      outline-offset: 2px;
-    }
-    .dp-tog input:checked + .dp-track .dp-thumb {
-      background: var(--active-fg); transform: translateX(14px);
-    }
-
-    /* Chevron */
-    .dp-chev { font-size: 9px; display: inline-block; transition: transform .05s steps(2,end); }
-    .dp-p.collapsed .dp-chev { transform: rotate(180deg); }
+    .dp-logo { display: flex; align-items: center; gap: 8px; margin-right: auto; pointer-events: none; }
+    .dp-logo-img, .dp-logo-fallback { width: 20px; height: 20px; display: block; }
+    .dp-logo-tx { font-size: 14px; font-weight: 700; white-space: nowrap; }
+    .dp-p.collapsed .dp-header { height: 44px; border-bottom: 0; }
     .dp-p.collapsed .dp-body { display: none; }
+    .dp-p.collapsed .dp-chev { transform: rotate(180deg); }
+
+    /* Overlay switch */
+    .dp-tog { display: flex; align-items: center; min-height: 32px; cursor: pointer; position: relative; }
+    .dp-tog input, .dp-add input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+    .dp-track { width: 40px; height: 24px; padding: 3px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+    .dp-thumb { display: block; width: 16px; height: 16px; border-radius: 50%; background: var(--line); transition: transform .12s; }
+    .dp-tog input:checked + .dp-track { background: var(--acc); border-color: var(--acc); }
+    .dp-tog input:checked + .dp-track .dp-thumb { background: var(--acc-fg); transform: translateX(16px); }
+    .dp-tog input:focus-visible + .dp-track { outline: 2px solid var(--tx); outline-offset: 2px; }
 
     /* Body */
-    .dp-body {
-      max-height: 440px; overflow-y: auto; overflow-x: hidden;
-      scrollbar-width: thin; scrollbar-color: var(--surf3) transparent;
-    }
-    .dp-body::-webkit-scrollbar { width: 3px; }
-    .dp-body::-webkit-scrollbar-thumb { background: var(--brd-hi); border-radius: 0; }
+    .dp-body { max-height: min(616px, calc(100vh - 74px)); overflow: hidden auto; scrollbar-width: thin; }
+    .dp-sec { display: grid; gap: 8px; padding: 12px; border-bottom: 1px solid var(--line); }
 
-    /* Sections */
-    .dp-sec { padding: 8px 12px; border-bottom: var(--line) solid var(--brd); }
-    .dp-sec:last-child { border-bottom: none; }
-    .dp-shead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
-    .dp-slabel { font-size: 9px; font-weight: 700; letter-spacing: .1em; color: var(--tx3); text-transform: uppercase; }
-    .dp-layer-tools { display: flex; align-items: center; justify-content: flex-end; gap: 5px; flex-wrap: wrap; min-width: 0; }
+    /* Buttons */
+    .dp-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-width: 32px; height: 32px; padding: 0 10px;
+      border: 1px solid var(--line); border-radius: 4px; background: var(--surf);
+      font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color .12s;
+    }
+    .dp-btn:hover { background: var(--hover); }
+    .dp-btn:active { transform: translateY(1px); }
+    .dp-btn.on, .dp-btn.main { background: var(--acc); border-color: var(--acc); color: var(--acc-fg); }
+    .dp-btn.sq { width: 32px; padding: 0; flex: none; }
+    .dp-btn.plain { border-color: transparent; background: none; }
+    .dp-btn.plain:hover { background: var(--hover); }
+    .dp-btn.danger { color: var(--dng); }
 
-    /* Add button */
-    .dp-addbtn {
-      display: flex; align-items: center; justify-content: center;
-      gap: 4px; min-width: 64px; height: 28px; padding: 0 8px;
-      background: var(--surf2); border: var(--line) solid var(--brd);
-      border-radius: 0; color: var(--tx2); cursor: pointer; font-size: 10.5px; font-weight: 800; line-height: 1;
-      transition: background .05s steps(2,end), border-color .05s steps(2,end), color .05s steps(2,end);
-    }
-    .dp-addbtn:hover { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-    .dp-addbtn:active { background: var(--brd-hi); color: var(--bg); }
-    .dp-addbtn:disabled { cursor: default; opacity: .45; }
-    .dp-addbtn input {
-      position: absolute; width: 1px; height: 1px; margin: 0; padding: 0;
-      opacity: 0; pointer-events: none;
-    }
-    .dp-add-plus { font-size: 15px; font-weight: 800; line-height: 1; }
-    .dp-pastebtn { min-width: 0; padding: 0 8px; background: var(--surf2); color: var(--tx2); border-color: var(--brd); }
-    .dp-pastebtn:hover { background: var(--active-bg); color: var(--active-fg); }
-    .dp-clearbtn { min-width: 0; padding: 0 8px; background: var(--dng-bg); border-color: var(--dng); color: var(--dng); }
-    .dp-clearbtn:hover { background: var(--dng); border-color: var(--dng); color: var(--dng-fg); }
-    .dp-visallbtn { min-width: 0; padding: 0 7px; background: var(--surf2); color: var(--tx2); border-color: var(--brd); }
-    .dp-visallbtn:hover { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-    .dp-applyall {
-      margin-left: 4px; min-width: 80px; height: 28px; padding: 0 8px;
-      background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0;
-      color: var(--tx2); cursor: pointer; font: 700 10px/1 var(--sans);
-    }
-    .dp-applyall:hover { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-
-    /* Layer list */
-    .dp-ll { display: flex; flex-direction: column; gap: 4px; }
+    /* Layers */
+    .dp-shead { display: flex; align-items: center; gap: 4px; min-height: 32px; }
+    .dp-slabel { margin-right: auto; font-weight: 700; white-space: nowrap; }
+    .dp-ll { display: grid; gap: 4px; }
     .dp-li {
-      display: flex; align-items: center; gap: 8px;
-      padding: 6px; border-radius: 0; border: var(--line) solid var(--brd);
-      position: relative;
-      cursor: pointer; transition: background .05s steps(2,end), border-color .05s steps(2,end), color .05s steps(2,end);
+      display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 4px; min-width: 0;
+      border: 1px solid var(--line); border-radius: 4px; background: var(--surf); cursor: pointer;
     }
-    .dp-li:hover  { background: var(--surf2); border-color: var(--brd-hi); }
-    .dp-li.active {
-      background: var(--active-bg);
-      border-color: var(--active-brd);
-      color: var(--active-fg);
-      outline: var(--line) solid var(--active-brd);
-      outline-offset: -4px;
+    .dp-li:hover { background: var(--hover); }
+    .dp-li.active { background: var(--acc); border-color: var(--acc); color: var(--acc-fg); }
+    .dp-li.hid .dp-th, .dp-li.hid .dp-linfo { opacity: .7; }
+    .dp-reorder { display: grid; flex: none; }
+    .dp-orderbtn, .dp-layer-actions button {
+      display: grid; place-items: center; border: 0; border-radius: 4px; background: none; cursor: pointer;
     }
-    .dp-li.active .dp-th {
-      border-color: var(--active-brd);
-    }
-    .dp-li.active .dp-lname,
-    .dp-li.active .dp-lmeta { color: var(--active-fg); font-weight: 800; }
-
-    .dp-th { width: 32px; height: 24px; border-radius: 0; overflow: hidden; background: var(--surf3); border: var(--line) solid var(--brd); flex-shrink: 0; }
+    .dp-orderbtn { width: 24px; height: 22px; }
+    .dp-orderbtn:disabled { opacity: .4; cursor: default; }
+    .dp-layer-actions { display: flex; flex: none; }
+    .dp-layer-actions button { width: 30px; height: 32px; }
+    .dp-orderbtn:not(:disabled):hover, .dp-layer-actions button:hover { background: rgb(127 140 170 / .35); }
+    .dp-li.active :focus-visible { outline-color: var(--acc-fg); outline-offset: -2px; }
+    .dp-th { width: 36px; height: 28px; flex: none; overflow: hidden; border: 1px solid var(--line); border-radius: 2px; background: #ffffff; }
     .dp-th img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .dp-linfo { flex: 1; min-width: 0; }
-    .dp-lname { font-size: 11px; font-weight: 500; color: var(--tx); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .dp-lmeta { font-size: 9.5px; color: var(--tx3); font-family: var(--mono); }
-
-    .dp-reorder { display: grid; grid-template-rows: 1fr 1fr; gap: 2px; flex-shrink: 0; }
-    .dp-orderbtn {
-      width: 24px; height: 12px; display: flex; align-items: center; justify-content: center;
-      border: var(--line) solid var(--brd); border-radius: 0; background: var(--surf2);
-      color: var(--tx2); cursor: pointer; font-size: 8px; line-height: 1; padding: 0;
-      transition: background .05s steps(2,end), color .05s steps(2,end), border-color .05s steps(2,end), opacity .05s steps(2,end);
-    }
-    .dp-orderbtn:hover { background: var(--active-bg); color: var(--active-fg); border-color: var(--active-brd); }
-    .dp-orderbtn:disabled { cursor: default; opacity: .34; color: var(--tx3); }
-
-    .dp-layer-actions { display: flex; align-items: center; gap: 3px; flex-shrink: 0; }
-    .dp-visbtn, .dp-list-lock, .dp-list-del {
-      border: var(--line) solid var(--brd); cursor: pointer;
-      width: 28px; height: 28px; padding: 0; border-radius: 0; display: flex; align-items: center; justify-content: center;
-      transition: opacity .05s steps(2,end), color .05s steps(2,end), background .05s steps(2,end), border-color .05s steps(2,end); flex-shrink: 0;
-    }
-    .dp-visbtn { background: var(--surf2); color: var(--tx2); opacity: .78; }
-    .dp-visbtn:hover { opacity: 1; background: var(--active-bg); color: var(--active-fg); border-color: var(--active-brd); }
-    .dp-visbtn.hid { opacity: .45; }
-    .dp-list-lock { background: var(--surf2); color: var(--tx2); }
-    .dp-list-lock:hover { background: var(--active-bg); color: var(--active-fg); border-color: var(--active-brd); }
-    .dp-list-lock.on {
-      background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg);
-      outline: var(--line) solid var(--active-brd);
-      outline-offset: -4px;
-    }
-    .dp-list-del { background: var(--dng-bg); border-color: var(--dng); color: var(--dng); }
-    .dp-list-del:hover { background: var(--dng); border-color: var(--dng); color: #fff; }
-
-    /* Empty */
-    .dp-empty { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 8px; text-align: center; color: var(--tx3); font-size: 10.5px; }
+    .dp-lname, .dp-lmeta { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .dp-lname { font-weight: 700; }
+    .dp-empty { padding: 20px 12px; border: 1px dashed var(--line); border-radius: 4px; text-align: center; }
+    .dp-adds { display: flex; flex-wrap: wrap; gap: 8px; }
+    .dp-adds > :last-child { flex: 1 1 auto; }
 
     /* Controls */
-    .dp-ni { /* name input */
-      flex: 1; min-width: 0; width: auto; background: var(--surf2); border: 1px solid var(--brd);
-      border-radius: 0; color: var(--tx); font-family: var(--sans); font-size: 11px;
-      font-weight: 600; min-height: 28px; padding: 4px 8px; outline: none; transition: border-color .05s steps(2,end);
+    #dp-ctrl { display: none; }
+    .dp-row { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 8px; align-items: center; }
+    .dp-row > div { display: flex; align-items: center; gap: 4px; min-width: 0; }
+    .dp-cl { font-weight: 600; white-space: nowrap; }
+    .dp-nw {
+      display: flex; align-items: center; flex: 1; min-width: 0; height: 32px; padding: 0 8px;
+      border: 1px solid var(--line); border-radius: 4px; background: var(--surf); white-space: nowrap;
     }
-    .dp-ni:focus { border-color: var(--brd-hi); background: var(--surf3); }
-
-    .dp-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
-    .dp-row:last-child { margin-bottom: 0; }
-    .dp-cl { font-size: 10.5px; color: var(--tx2); width: 46px; flex-shrink: 0; }
-    .dp-name-row .dp-cl, .dp-blend-row .dp-cl { font-weight: 600; }
-    .dp-blend-row.is-active .dp-cl { color: var(--active-brd); font-weight: 700; }
-
-    /* Slider */
-    .dp-sw { flex: 1; }
-    .dp-sl { -webkit-appearance: none; width: 100%; height: 8px; border-radius: 0; background: var(--surf3); border: var(--line) solid var(--brd); outline: none; cursor: pointer; }
-    .dp-sl::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 20px; border-radius: 0; background: var(--active-bg); border: var(--line) solid var(--active-brd); cursor: pointer; }
-    .dp-sl::-webkit-slider-thumb:hover { background: var(--brd-hi); }
-
-    /* Num input */
-    .dp-nw { display: flex; align-items: center; min-height: 28px; background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0; overflow: hidden; transition: border-color .05s steps(2,end); }
-    .dp-nw:focus-within { border-color: var(--brd-hi); }
-    .dp-nw.f1 { flex: 1; min-width: 0; }
-    .dp-num { background: transparent; border: none; color: var(--tx); font-family: var(--mono); font-size: 11px; padding: 3px 5px; text-align: right; outline: none; }
-    .dp-num.fw { width: 100%; }
+    .dp-nw:focus-within { outline: 2px solid var(--tx); outline-offset: 1px; }
+    .dp-num { width: 100%; min-width: 0; border: 0; background: none; outline: none; text-align: right; -moz-appearance: textfield; appearance: textfield; }
     .dp-num::-webkit-inner-spin-button, .dp-num::-webkit-outer-spin-button { -webkit-appearance: none; }
-    .dp-unit { font-family: var(--mono); font-size: 9.5px; color: var(--tx3); padding: 0 5px 0 1px; }
+    .dp-ni { text-align: left; user-select: text; }
+    .dp-unit { padding-left: 3px; }
+    .dp-sel { flex: 1; min-width: 0; height: 32px; padding: 0 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--surf); font-weight: 600; cursor: pointer; }
+    .dp-sel option { background: var(--surf); color: var(--tx); }
+    /* Orange on black is what a drifted blue leaves behind, so it is reserved for Difference */
+    .dp-blend-row.is-diff .dp-sel { background: #000000; border-color: #ffaa33; color: #ffaa33; }
+    .dp-sl { --v: 50%; -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 32px; background: none; cursor: pointer; }
+    .dp-sl::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--acc) var(--v), var(--line) var(--v)); }
+    .dp-sl::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -7px; border: 2px solid var(--surf); border-radius: 50%; background: var(--acc); }
+    .dp-row > .dp-axes { flex-wrap: wrap; gap: 4px 6px; }
+    .dp-axis { display: flex; align-items: center; gap: 2px; flex: 1 1 130px; min-width: 0; }
+    .dp-axis b { width: 10px; }
+    .dp-axis .dp-btn { width: 28px; min-width: 28px; }
+    .dp-axis .dp-nw { padding: 0 4px; }
+    .dp-qa { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+    .dp-trow { display: grid; grid-template-columns: 1fr 84px; gap: 8px; }
+    .dp-onum-w { flex: 0 0 68px; }
 
-    /* Step buttons */
-    .dp-sb { display: flex; align-items: center; justify-content: center; min-width: 28px; height: 28px; background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0; color: var(--tx2); cursor: pointer; padding: 0; font-size: 10px; flex-shrink: 0; transition: background .05s steps(2,end), color .05s steps(2,end), border-color .05s steps(2,end); line-height: 1; }
-    .dp-sb:hover { background: var(--active-bg); color: var(--active-fg); border-color: var(--active-brd); }
-    .dp-sb:active { background: var(--brd-hi); color: var(--bg); }
-    .dp-scale-preset { min-width: 48px; padding: 0 5px; font-family: var(--mono); font-size: 9.5px; }
-
-    /* Quick-action */
-    .dp-qa { gap: 4px; }
-    .dp-qbtn { flex: 1; min-height: 28px; background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0; color: var(--tx2); cursor: pointer; font-family: var(--sans); font-size: 10px; font-weight: 800; padding: 3px 4px; text-align: center; transition: background .05s steps(2,end), color .05s steps(2,end), border-color .05s steps(2,end); }
-    .dp-qbtn:hover { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-
-    /* Select */
-    .dp-selw { position: relative; flex: 1; }
-    .dp-selw::after { content: '▾'; position: absolute; right: 8px; top: 50%; transform: translateY(-50%); color: var(--tx3); font-size: 9px; pointer-events: none; }
-    .dp-sel { width: 100%; min-height: 28px; -webkit-appearance: none; background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0; color: var(--tx); font-family: var(--sans); font-size: 10.5px; padding: 4px 22px 4px 8px; cursor: pointer; outline: none; transition: background .05s steps(2,end), border-color .05s steps(2,end), color .05s steps(2,end); }
-    .dp-sel:focus { border-color: var(--active-brd); outline: var(--line) solid var(--active-brd); outline-offset: 2px; }
-    .dp-blend-row.is-active .dp-selw::before {
-      content: none; display: none;
-    }
-    .dp-blend-row.is-active .dp-selw::after { color: var(--acc); }
-    .dp-blend-row.is-active .dp-sel {
-      background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg);
-      font-weight: 700; padding-right: 20px;
-      outline: var(--line) solid var(--active-brd);
-      outline-offset: -4px;
-    }
-
-    /* Tool buttons */
-    .dp-trow { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px; }
-    .dp-tbtn { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 116px; min-height: 28px; background: var(--surf2); border: var(--line) solid var(--brd); border-radius: 0; color: var(--tx2); cursor: pointer; font-family: var(--sans); font-size: 10.5px; font-weight: 800; padding: 4px 8px; transition: background .05s steps(2,end), color .05s steps(2,end), border-color .05s steps(2,end); }
-    .dp-tbtn:hover { background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); }
-    .dp-tbtn.on   {
-      background: var(--active-bg); border-color: var(--active-brd); color: var(--active-fg); font-weight: 800;
-      outline: var(--line) solid var(--active-brd);
-      outline-offset: -4px;
-    }
-    /* Initially-hidden elements */
-    #dp-ctrl  { display: none; }
-    #dp-gsize { display: flex; }
-    .dp-onum-w { width: 36px; }
-    .dp-gnum-w { width: 38px; }
+    /* Footer */
+    .dp-foot { display: flex; align-items: center; gap: 4px; padding: 6px 8px; background: var(--surf); }
+    .dp-foot .dp-sel { flex: none; width: 112px; border-color: transparent; font-weight: 400; }
+    .dp-foot .dp-sel:hover { background: var(--hover); }
+    .dp-foot .dp-btn { font-weight: 400; }
+    .dp-help { margin-left: auto; }
 
     /* Drop zone overlay (inside panel) */
     .dp-dropzone {
       display: none; position: absolute; inset: 0; z-index: 20; pointer-events: none;
-      align-items: center; justify-content: center; flex-direction: column; gap: 6px;
-      background: var(--bg); border: var(--line-strong) dashed var(--active-brd);
-      border-radius: var(--r); color: var(--acc); font-size: 11px; font-weight: 500;
+      align-items: center; justify-content: center; flex-direction: column; gap: 8px;
+      background: var(--bg); border: 2px dashed var(--acc); border-radius: 5px; font-weight: 700;
     }
-    .dp-p.dp-light .dp-dropzone { background: var(--bg); }
     .dp-dropzone.active { display: flex; }
 
-    @media (max-width: 380px) {
-      .dp-header { gap: 8px; padding: 0 8px; }
-      .dp-logo { gap: 5px; padding-right: 8px; }
-      .dp-logo-tx { font-size: 12px; }
-      .dp-hbtns { gap: 5px; }
-      .dp-settings { gap: 4px; padding-right: 5px; }
-      .dp-overlay-actions { gap: 3px; }
-      .dp-lang { width: 78px; font-size: 9.5px; }
+    @media (max-width: 360px) {
+      .dp-row > .dp-scale { flex-wrap: wrap; }
+      .dp-scale .dp-nw { flex-basis: 84px; }
+      .dp-foot { flex-wrap: wrap; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
     }
   `;
 
@@ -1263,31 +1087,15 @@
       <path d="M3.6 3.4h3.8M14.6 3.4h3.8M3.6 14.4h3.8M14.6 14.4h3.8" stroke="#5feeff" stroke-width="1" stroke-linecap="round" opacity=".85"/>
     </svg>`;
     const logoMark = logoURL
-      ? `<img class="dp-logo-img" src="${logoURL}" width="22" height="22" alt="" aria-hidden="true">`
+      ? `<img class="dp-logo-img" src="${logoURL}" width="20" height="20" alt="" aria-hidden="true">`
       : logoFallback;
-    const eyeOn  = `<svg width="13" height="10" viewBox="0 0 13 10"><ellipse cx="6.5" cy="5" rx="5.5" ry="4" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="6.5" cy="5" r="1.8" fill="currentColor"/></svg>`;
-    const eyeOff = `<svg width="13" height="11" viewBox="0 0 13 11"><line x1="1" y1="1" x2="12" y2="10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M3 7.5A5.5 4 0 0 0 10 7.5" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg>`;
-    const gridSVG = `<svg aria-hidden="true" width="12" height="12" viewBox="0 0 14 14"><line x1="0" y1="4.67" x2="14" y2="4.67" stroke="currentColor" stroke-width="1.2"/><line x1="0" y1="9.33" x2="14" y2="9.33" stroke="currentColor" stroke-width="1.2"/><line x1="4.67" y1="0" x2="4.67" y2="14" stroke="currentColor" stroke-width="1.2"/><line x1="9.33" y1="0" x2="9.33" y2="14" stroke="currentColor" stroke-width="1.2"/></svg>`;
 
     return `<div class="dp-p" id="dpp" data-theme="${currentTheme}" role="region" aria-label="DiffPixel">
       <!-- Header -->
       <div class="dp-header" id="dp-drag">
         <div class="dp-logo">${logoMark}<span class="dp-logo-tx">DiffPixel</span></div>
-        <div class="dp-hbtns">
-          <div class="dp-settings">
-          <select class="dp-lang" id="dp-lang" title="${t('languageTitle')}" aria-label="${t('languageTitle')}">
-            <option value="auto" ${langMode === 'auto' ? 'selected' : ''}>${t('languageAuto')}</option>
-            <option value="en" ${langMode === 'en' ? 'selected' : ''}>${t('languageEnglish')}</option>
-            <option value="ja" ${langMode === 'ja' ? 'selected' : ''}>${t('languageJapanese')}</option>
-          </select>
-          <button type="button" class="dp-ibtn dp-help" id="dp-help" title="${t('helpTitle')}" aria-label="${t('helpTitle')}">?</button>
-          <button type="button" class="dp-ibtn" id="dp-theme" title="${t(currentTheme === 'light' ? 'themeDark' : 'themeLight')}" aria-pressed="false" aria-label="${t('toggleTheme')}">${themeIconSVG(currentTheme)}</button>
-          </div>
-          <div class="dp-overlay-actions" aria-label="${t('overlayLabel')}">
-          <label class="dp-tog" title="${t('toggleOverlay')}" aria-label="${t('toggleOverlay')}"><input type="checkbox" id="dp-en" aria-label="${t('toggleOverlay')}"/><span class="dp-track"><span class="dp-thumb"></span></span></label>
-          <button type="button" class="dp-ibtn" id="dp-col" title="${collapseTitle}" aria-label="${collapseTitle}"><span class="dp-chev">▲</span></button>
-          </div>
-        </div>
+        <label class="dp-tog" title="${t('toggleOverlay')}"><input type="checkbox" id="dp-en" aria-label="${t('toggleOverlay')}"/><span class="dp-track"><span class="dp-thumb"></span></span></label>
+        <button type="button" class="dp-btn sq plain" id="dp-col" title="${collapseTitle}" aria-label="${collapseTitle}"><span class="dp-chev">${ICONS.up}</span></button>
       </div>
       <!-- Drop zone overlay -->
       <div class="dp-dropzone" id="dp-dropzone">
@@ -1300,38 +1108,30 @@
         <div class="dp-sec">
           <div class="dp-shead">
             <span class="dp-slabel">${t('sectionLayers')}</span>
-            <div class="dp-layer-tools">
-              <button type="button" class="dp-addbtn dp-visallbtn" id="dp-vis-all" title="${allVisibilityTitle}" aria-label="${allVisibilityTitle}">
-                <span id="dp-vis-all-label">${t(areAllLayersVisible() ? 'hideAllLayers' : 'showAllLayers')}</span>
-              </button>
-              <button type="button" class="dp-addbtn dp-clearbtn" id="dp-clear-all" title="${t('clearAllTitle')}" aria-label="${t('clearAllTitle')}">
-                <span>${t('btnClearAll')}</span>
-              </button>
-              <button type="button" class="dp-addbtn dp-pastebtn" id="dp-paste" title="${t('btnPasteLayer')}" aria-label="${t('btnPasteLayer')}">
-                <span>${t('btnPasteLayer')}</span>
-              </button>
-              <label class="dp-addbtn" id="dp-add" role="button" tabindex="0" title="${t('addLayerTitle')}" aria-label="${t('addLayerTitle')}">
-                <span class="dp-add-plus">+</span><span>${t('btnAddLayer')}</span>
-                <input type="file" id="dp-file" accept="image/*" multiple tabindex="-1" aria-label="${t('addLayerTitle')}"/>
-              </label>
-            </div>
+            <button type="button" class="dp-btn plain" id="dp-vis-all" title="${allVisibilityTitle}" aria-label="${allVisibilityTitle}"><span id="dp-vis-all-label">${t(areAllLayersVisible() ? 'hideAllLayers' : 'showAllLayers')}</span></button>
+            <button type="button" class="dp-btn plain danger" id="dp-clear-all" title="${t('clearAllTitle')}">${t('btnClearAll')}</button>
           </div>
           <div class="dp-ll" id="dp-ll" role="listbox" aria-label="${t('sectionLayers')}" title="${layerSwitchTitle}">
-            <div class="dp-empty" id="dp-empty">
-              <svg width="24" height="24" viewBox="0 0 32 32" fill="none" opacity=".35" aria-hidden="true"><rect x="2" y="2" width="13" height="13" rx="1.5" stroke="var(--acc)" stroke-width="1.5"/><rect x="17" y="2" width="13" height="13" rx="1.5" stroke="var(--acc)" stroke-width="1.5" opacity=".5"/><rect x="2" y="17" width="13" height="13" rx="1.5" stroke="var(--acc)" stroke-width="1.5" opacity=".5"/><rect x="17" y="17" width="13" height="13" rx="1.5" stroke="var(--acc)" stroke-width="1.5"/></svg>
-              <p>${t('emptyState')}</p>
-            </div>
+            <p class="dp-empty" id="dp-empty">${t('emptyState')}</p>
+          </div>
+          <div class="dp-adds">
+            <label class="dp-btn dp-add" id="dp-add" role="button" tabindex="0" title="${t('addLayerTitle')}">
+              ${ICONS.plus}<span>${t('btnAddLayer')}</span>
+              <input type="file" id="dp-file" accept="image/*" multiple tabindex="-1" aria-label="${t('addLayerTitle')}"/>
+            </label>
+            <button type="button" class="dp-btn" id="dp-paste">${t('btnPasteLayer')}</button>
           </div>
         </div>
         <!-- Controls -->
         <div class="dp-sec" id="dp-ctrl">
-          <div class="dp-row dp-name-row">
+          <div class="dp-row">
             <span class="dp-cl">${t('labelLayerName')}</span>
-            <input type="text" id="dp-lname" class="dp-ni" placeholder="${t('layerNamePlaceholder')}" maxlength="32" aria-label="${t('labelLayerName')}"/>
+            <div><div class="dp-nw"><input type="text" id="dp-lname" class="dp-num dp-ni" placeholder="${t('layerNamePlaceholder')}" maxlength="32" aria-label="${t('labelLayerName')}"/></div></div>
           </div>
           <div class="dp-row dp-blend-row" id="dp-blend-row">
             <span class="dp-cl">${t('labelBlend')}</span>
-            <div class="dp-selw"><select id="dp-blend" class="dp-sel" title="${blendShortcutTitle}" aria-label="${t('labelBlend')}">
+            <div>
+              <select id="dp-blend" class="dp-sel" title="${blendShortcutTitle}" aria-label="${t('labelBlend')}">
               <option value="normal">${t('blendNormal')}</option>
               <option value="invert">${t('blendInvert')}</option>
               <option value="difference">${t('blendDifference')}</option>
@@ -1340,49 +1140,64 @@
               <option value="overlay">${t('blendOverlay')}</option>
               <option value="hard-light">${t('blendHardLight')}</option>
               <option value="exclusion">${t('blendExclusion')}</option>
-            </select></div>
-            <button type="button" class="dp-applyall" id="dp-blend-all" title="${t('applyBlendAllTitle')}" aria-label="${t('applyBlendAllTitle')}">${t('btnApplyBlendAll')}</button>
+              </select>
+              <button type="button" class="dp-btn" id="dp-blend-all" title="${t('applyBlendAllTitle')}">${t('btnApplyBlendAll')}</button>
+            </div>
           </div>
           <div class="dp-row">
             <span class="dp-cl">${t('labelOpacity')}</span>
-            <div class="dp-sw"><input type="range" id="dp-osl" class="dp-sl" min="0" max="100" step="1" value="50" title="${alphaShortcutTitle}" aria-label="${t('labelOpacity')}"/></div>
-            <div class="dp-nw"><input type="number" id="dp-onum" class="dp-num dp-onum-w" min="0" max="100" value="50" title="${alphaShortcutTitle}" aria-label="${t('labelOpacity')}"/><span class="dp-unit">%</span></div>
+            <div>
+              <input type="range" id="dp-osl" class="dp-sl" min="0" max="100" step="1" value="50" title="${alphaShortcutTitle}" aria-label="${t('labelOpacity')}"/>
+              <div class="dp-nw dp-onum-w"><input type="number" id="dp-onum" class="dp-num" min="0" max="100" value="50" title="${alphaShortcutTitle}" aria-label="${t('labelOpacity')}"/><span class="dp-unit">%</span></div>
+            </div>
           </div>
           <div class="dp-row">
-            <span class="dp-cl">${t('labelX')}</span>
-            <button type="button" class="dp-sb" data-f="x" data-d="-1" title="${xLeftTitle}" aria-label="${t('labelX')} -1">◀</button>
-            <div class="dp-nw f1"><input type="number" id="dp-xi" class="dp-num fw" value="0" step="1" title="${moveShortcutTitle}" aria-label="${t('labelX')}"/><span class="dp-unit">px</span></div>
-            <button type="button" class="dp-sb" data-f="x" data-d="1" title="${xRightTitle}" aria-label="${t('labelX')} +1">▶</button>
-          </div>
-          <div class="dp-row">
-            <span class="dp-cl">${t('labelY')}</span>
-            <button type="button" class="dp-sb" data-f="y" data-d="-1" title="${yUpTitle}" aria-label="${t('labelY')} -1">◀</button>
-            <div class="dp-nw f1"><input type="number" id="dp-yi" class="dp-num fw" value="0" step="1" title="${moveShortcutTitle}" aria-label="${t('labelY')}"/><span class="dp-unit">px</span></div>
-            <button type="button" class="dp-sb" data-f="y" data-d="1" title="${yDownTitle}" aria-label="${t('labelY')} +1">▶</button>
+            <span class="dp-cl">${t('labelPosition')}</span>
+            <div class="dp-axes">
+              <div class="dp-axis">
+                <b>${t('labelX')}</b>
+                <button type="button" class="dp-btn sq dp-sb" data-f="x" data-d="-1" title="${xLeftTitle}" aria-label="${t('labelX')} -1">${ICONS.left}</button>
+                <div class="dp-nw"><input type="number" id="dp-xi" class="dp-num" value="0" step="1" title="${moveShortcutTitle}" aria-label="${t('labelX')}"/><span class="dp-unit">px</span></div>
+                <button type="button" class="dp-btn sq dp-sb" data-f="x" data-d="1" title="${xRightTitle}" aria-label="${t('labelX')} +1">${ICONS.right}</button>
+              </div>
+              <div class="dp-axis">
+                <b>${t('labelY')}</b>
+                <button type="button" class="dp-btn sq dp-sb" data-f="y" data-d="-1" title="${yUpTitle}" aria-label="${t('labelY')} -1">${ICONS.up}</button>
+                <div class="dp-nw"><input type="number" id="dp-yi" class="dp-num" value="0" step="1" title="${moveShortcutTitle}" aria-label="${t('labelY')}"/><span class="dp-unit">px</span></div>
+                <button type="button" class="dp-btn sq dp-sb" data-f="y" data-d="1" title="${yDownTitle}" aria-label="${t('labelY')} +1">${ICONS.down}</button>
+              </div>
+            </div>
           </div>
           <div class="dp-row">
             <span class="dp-cl">${t('labelScale')}</span>
-            <button type="button" class="dp-sb" data-f="scale" data-d="-1" title="${scaleDownTitle}" aria-label="${t('labelScale')} -0.1">−</button>
-            <button type="button" class="dp-sb dp-scale-preset" id="dp-half" title="${scaleHalfTitle}" aria-label="${t('btnScaleHalf')}">0.50 x</button>
-            <div class="dp-nw f1"><input type="text" id="dp-si" class="dp-num fw" value="1.00" inputmode="decimal" autocomplete="off" title="${moveShortcutTitle}; ${scaleNudgeTitle}" aria-label="${t('labelScale')}"/><span class="dp-unit">x</span></div>
-            <button type="button" class="dp-sb dp-scale-preset" id="dp-double" title="${scaleDoubleTitle}" aria-label="${t('btnScaleDouble')}">2.00 x</button>
-            <button type="button" class="dp-sb" data-f="scale" data-d="1" title="${scaleUpTitle}" aria-label="${t('labelScale')} +0.1">+</button>
+            <div class="dp-scale">
+              <button type="button" class="dp-btn sq dp-sb" data-f="scale" data-d="-1" title="${scaleDownTitle}" aria-label="${t('labelScale')} -0.1">${ICONS.minus}</button>
+              <div class="dp-nw"><input type="text" id="dp-si" class="dp-num" value="1.00" inputmode="decimal" autocomplete="off" title="${moveShortcutTitle}; ${scaleNudgeTitle}" aria-label="${t('labelScale')}"/><span class="dp-unit">x</span></div>
+              <button type="button" class="dp-btn sq dp-sb" data-f="scale" data-d="1" title="${scaleUpTitle}" aria-label="${t('labelScale')} +0.1">${ICONS.plus}</button>
+              <button type="button" class="dp-btn" id="dp-half" title="${scaleHalfTitle}" aria-label="${t('btnScaleHalf')}">0.5x</button>
+              <button type="button" class="dp-btn" id="dp-double" title="${scaleDoubleTitle}" aria-label="${t('btnScaleDouble')}">2x</button>
+            </div>
           </div>
-          <div class="dp-row dp-qa">
-            <button type="button" class="dp-qbtn" id="dp-reset" title="${t('btnResetTitle')}" aria-label="${t('btnResetTitle')}">${t('btnReset')}</button>
-            <button type="button" class="dp-qbtn" id="dp-center" title="${t('btnCenterTitle')}" aria-label="${t('btnCenterTitle')}">${t('btnCenter')}</button>
-            <button type="button" class="dp-qbtn" id="dp-fitw" title="${t('btnFitWTitle')}" aria-label="${t('btnFitWTitle')}">${t('btnFitW')}</button>
+          <div class="dp-qa">
+            <button type="button" class="dp-btn" id="dp-reset" title="${t('btnResetTitle')}">${t('btnReset')}</button>
+            <button type="button" class="dp-btn" id="dp-center" title="${t('btnCenterTitle')}">${t('btnCenter')}</button>
+            <button type="button" class="dp-btn" id="dp-fitw" title="${t('btnFitWTitle')}">${t('btnFitW')}</button>
           </div>
         </div>
         <!-- Tools -->
-        <div class="dp-sec">
-          <div class="dp-trow">
-            <button type="button" class="dp-tbtn" id="dp-grid" title="${gridTitle}" aria-pressed="false">${gridSVG} <span>${t('btnGrid')}</span></button>
-            <div class="dp-nw" id="dp-gsize">
-              <input type="number" id="dp-gnum" class="dp-num dp-gnum-w" min="2" max="128" step="1" value="8" aria-label="${t('gridSizeLabel')}"/>
-              <span class="dp-unit">px</span>
-            </div>
-          </div>
+        <div class="dp-sec dp-trow">
+          <button type="button" class="dp-btn" id="dp-grid" title="${gridTitle}" aria-pressed="false">${ICONS.grid}<span>${t('btnGrid')}</span></button>
+          <div class="dp-nw"><input type="number" id="dp-gnum" class="dp-num" min="2" max="128" step="1" value="8" aria-label="${t('gridSizeLabel')}"/><span class="dp-unit">px</span></div>
+        </div>
+        <!-- Settings -->
+        <div class="dp-foot">
+          <select class="dp-sel" id="dp-lang" title="${t('languageTitle')}" aria-label="${t('languageTitle')}">
+            <option value="auto" ${langMode === 'auto' ? 'selected' : ''}>${t('languageAuto')}</option>
+            <option value="en" ${langMode === 'en' ? 'selected' : ''}>${t('languageEnglish')}</option>
+            <option value="ja" ${langMode === 'ja' ? 'selected' : ''}>${t('languageJapanese')}</option>
+          </select>
+          <button type="button" class="dp-btn plain" id="dp-theme"></button>
+          <button type="button" class="dp-btn plain dp-help" id="dp-help" title="${t('helpTitle')}">${t('helpLabel')}</button>
         </div>
       </div>
     </div>`;
@@ -1461,21 +1276,18 @@
     _setPos(x, y) {
       const panelWidth = this.root?.getBoundingClientRect().width || Math.min(PANEL_WIDTH, Math.max(0, window.innerWidth - 16));
       this._px = Math.min(Math.max(0, x), Math.max(0, window.innerWidth - panelWidth));
-      this._py = Math.min(Math.max(0, y), window.innerHeight - 40);
+      this._py = Math.min(Math.max(0, y), window.innerHeight - PANEL_HEADER_HEIGHT);
       this.root.style.left = `${this._px}px`;
       this.root.style.top  = `${this._py}px`;
     }
 
     applyTheme(theme) {
       currentTheme = normalizeTheme(theme);
-      this.root?.classList.toggle('dp-light', currentTheme === 'light');
       this.root?.setAttribute('data-theme', currentTheme);
       const btn = this.shadow?.getElementById('dp-theme');
       if (btn) {
         btn.title = t(currentTheme === 'light' ? 'themeDark' : 'themeLight');
-        btn.setAttribute('aria-label', btn.title);
-        btn.setAttribute('aria-pressed', 'false');
-        btn.innerHTML = themeIconSVG(currentTheme);
+        btn.textContent = t(currentTheme === 'light' ? 'themeNowLight' : 'themeNowDark');
       }
     }
 
@@ -1521,19 +1333,18 @@
       const visibilityLabel = this.shadow.getElementById('dp-vis-all-label');
       const visibilityTitle = t(allVisible ? 'hideAllLayersTitle' : 'showAllLayersTitle');
       if (visibilityAll) {
-        visibilityAll.disabled = !hasLayers;
+        visibilityAll.hidden = !hasLayers;
         visibilityAll.title = visibilityTitle;
         visibilityAll.setAttribute('aria-label', visibilityTitle);
       }
       if (visibilityLabel) visibilityLabel.textContent = t(allVisible ? 'hideAllLayers' : 'showAllLayers');
       const clearAll = this.shadow.getElementById('dp-clear-all');
-      if (clearAll) clearAll.disabled = !hasLayers;
-      const blendAll = this.shadow.getElementById('dp-blend-all');
-      if (blendAll) blendAll.disabled = !hasLayers;
+      if (clearAll) clearAll.hidden = !hasLayers;
+      this.shadow.getElementById('dp-add')?.classList.toggle('main', !hasLayers);
 
       layerMeta.forEach((meta, index) => {
         const item = document.createElement('div');
-        item.className = 'dp-li' + (meta.id === activeLayerId ? ' active' : '');
+        item.className = 'dp-li' + (meta.id === activeLayerId ? ' active' : '') + (meta.visible ? '' : ' hid');
         item.dataset.id = meta.id;
         item.tabIndex = 0;
         item.setAttribute('role', 'option');
@@ -1554,7 +1365,7 @@
         const nameDiv = document.createElement('div'); nameDiv.className = 'dp-lname';
         nameDiv.textContent = meta.name;
         const metaDiv = document.createElement('div'); metaDiv.className = 'dp-lmeta';
-        metaDiv.textContent = `${Math.round(meta.opacity * 100)}% | ${meta.x}px ${meta.y}px | x${formatScale(meta.scale)}`;
+        metaDiv.textContent = [`${Math.round(meta.opacity * 100)}%`, `X ${meta.x}`, `Y ${meta.y}`, `${formatScale(meta.scale)}x`].join('\u2002');
         info.appendChild(nameDiv); info.appendChild(metaDiv);
 
         const reorder = document.createElement('div');
@@ -1566,7 +1377,7 @@
         moveUp.title = t('moveLayerUp');
         moveUp.setAttribute('aria-label', `${t('moveLayerUp')}: ${meta.name}`);
         moveUp.disabled = index === 0;
-        moveUp.textContent = '▲';
+        moveUp.innerHTML = ICONS.up;
         moveUp.addEventListener('click', e => {
           e.stopPropagation();
           if (moveLayerInStack(meta.id, -1)) {
@@ -1581,7 +1392,7 @@
         moveDown.title = t('moveLayerDown');
         moveDown.setAttribute('aria-label', `${t('moveLayerDown')}: ${meta.name}`);
         moveDown.disabled = index === layerMeta.length - 1;
-        moveDown.textContent = '▼';
+        moveDown.innerHTML = ICONS.down;
         moveDown.addEventListener('click', e => {
           e.stopPropagation();
           if (moveLayerInStack(meta.id, 1)) {
@@ -1595,13 +1406,11 @@
 
         const vis = document.createElement('button');
         vis.type = 'button';
-        vis.className = 'dp-visbtn' + (!meta.visible ? ' hid' : '');
+        vis.className = 'dp-visbtn';
         vis.title = `${t(meta.visible ? 'visHide' : 'visShow')} (Alt + H)`;
         vis.setAttribute('aria-label', t(meta.visible ? 'visHide' : 'visShow'));
         vis.setAttribute('aria-pressed', String(!!meta.visible));
-        vis.innerHTML = meta.visible
-          ? `<svg width="13" height="10" viewBox="0 0 13 10" aria-hidden="true"><ellipse cx="6.5" cy="5" rx="5.5" ry="4" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="6.5" cy="5" r="1.8" fill="currentColor"/></svg>`
-          : `<svg width="13" height="11" viewBox="0 0 13 11" aria-hidden="true"><ellipse cx="6.5" cy="5.5" rx="5.5" ry="4" stroke="currentColor" stroke-width="1.3" fill="none"/><circle cx="6.5" cy="5.5" r="1.8" fill="currentColor"/><line x1="1" y1="1" x2="12" y2="10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>`;
+        vis.innerHTML = meta.visible ? ICONS.shown : ICONS.hidden;
         vis.addEventListener('click', e => {
           e.stopPropagation();
           meta.visible = !meta.visible;
@@ -1611,11 +1420,11 @@
 
         const lock = document.createElement('button');
         lock.type = 'button';
-        lock.className = 'dp-list-lock' + (meta.locked ? ' on' : '');
+        lock.className = 'dp-list-lock';
         lock.title = `${t('btnLock')} (Alt + L)`;
         lock.setAttribute('aria-label', `${t('btnLock')}: ${meta.name}`);
         lock.setAttribute('aria-pressed', String(!!meta.locked));
-        lock.innerHTML = `<svg width="10" height="11" viewBox="0 0 12 13" fill="none" aria-hidden="true"><rect x="1" y="5.5" width="10" height="7" rx="1.5" stroke="currentColor" stroke-width="1.4" fill="none"/><path d="M3 5.5V3.5a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>`;
+        lock.innerHTML = meta.locked ? ICONS.locked : ICONS.unlocked;
         lock.addEventListener('click', e => {
           e.stopPropagation();
           meta.locked = !meta.locked;
@@ -1628,7 +1437,7 @@
         del.className = 'dp-list-del';
         del.title = t('btnRemove');
         del.setAttribute('aria-label', `${t('btnRemove')}: ${meta.name}`);
-        del.innerHTML = `<svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><line x1="1.5" y1="1.5" x2="9.5" y2="9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><line x1="9.5" y1="1.5" x2="1.5" y2="9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+        del.innerHTML = ICONS.remove;
         del.addEventListener('click', e => {
           e.stopPropagation();
           this._removeLayer(meta.id);
@@ -1659,27 +1468,25 @@
       const ctrl = this.shadow.getElementById('dp-ctrl');
       if (!ctrl) return;
       if (!meta) { ctrl.style.display = 'none'; return; }
-      ctrl.style.display = 'block';
+      ctrl.style.display = 'grid';
       const g = id => this.shadow.getElementById(id);
       const ni = g('dp-lname'); if (ni && ni !== this.shadow.activeElement) ni.value = meta.name;
       const v = Math.round(meta.opacity * 100);
-      const os = g('dp-osl'); if (os) os.value = v;
+      const os = g('dp-osl'); if (os) { os.value = v; os.style.setProperty('--v', `${v}%`); }
       const on = g('dp-onum'); if (on) on.value = v;
       const xi = g('dp-xi'); if (xi) xi.value = meta.x;
       const yi = g('dp-yi'); if (yi) yi.value = meta.y;
       const si = g('dp-si'); if (si && si !== this.shadow.activeElement) si.value = formatScale(meta.scale);
       const bl = g('dp-blend'); if (bl) bl.value = meta.blendMode;
-      g('dp-blend-row')?.classList.toggle('is-active', meta.blendMode !== 'normal');
+      g('dp-blend-row')?.classList.toggle('is-diff', meta.blendMode === 'difference');
     }
 
     renderGrid() {
       if (!this.shadow) return;
       const btn  = this.shadow.getElementById('dp-grid');
-      const wrap = this.shadow.getElementById('dp-gsize');
       const inp  = this.shadow.getElementById('dp-gnum');
       btn?.classList.toggle('on', gridConfig.enabled);
       btn?.setAttribute('aria-pressed', String(!!gridConfig.enabled));
-      if (wrap) wrap.style.display = 'flex';
       if (inp)  inp.value = gridConfig.size;
     }
 
@@ -1842,13 +1649,14 @@
         const v = +e.target.value; meta.opacity = v / 100;
         layerDefaults.opacity = meta.opacity;
         const on = g('dp-onum'); if (on) on.value = v;
+        e.target.style.setProperty('--v', `${v}%`);
         layerDOM.get(meta.id)?.applyStyle(meta); this.renderLayers(); debounceSave();
       });
       g('dp-onum')?.addEventListener('input', e => {
         const meta = getActiveMeta(); if (!meta) return;
         const v = Math.min(100, Math.max(0, +e.target.value || 0)); meta.opacity = v / 100;
         layerDefaults.opacity = meta.opacity;
-        const os = g('dp-osl'); if (os) os.value = v;
+        const os = g('dp-osl'); if (os) { os.value = v; os.style.setProperty('--v', `${v}%`); }
         layerDOM.get(meta.id)?.applyStyle(meta); this.renderLayers(); debounceSave();
       });
       blurAndNudgeOnArrow(g('dp-osl'));
@@ -1942,7 +1750,7 @@
         meta.blendMode = e.target.value;
         meta.invert = false;
         layerDefaults.blendMode = meta.blendMode;
-        this.shadow.getElementById('dp-blend-row')?.classList.toggle('is-active', meta.blendMode !== 'normal');
+        g('dp-blend-row')?.classList.toggle('is-diff', meta.blendMode === 'difference');
         layerDOM.get(meta.id)?.applyStyle(meta); debounceSave();
         e.target.blur();
       });

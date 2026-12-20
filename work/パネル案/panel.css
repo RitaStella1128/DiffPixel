@@ -1,0 +1,42 @@
+/* 本体へそのまま移す想定。クラス名は content/content.js と同じ */
+.dp-p,.dp-p *{box-sizing:border-box;margin:0;padding:0}
+.dp-p{--bg:#14171f;--surf:#232835;--ln:#78829b;--tx:#fff;--acc:#7db0ff;--acc-fg:#0a1020;--hov:#323a4c;--dng:#ff8a9c;
+ position:relative;width:376px;max-width:calc(100vw - 16px);background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:6px;overflow:hidden;font:400 13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;font-variant-numeric:tabular-nums;color-scheme:dark}
+.dp-p[data-theme=light]{--bg:#f2f3f8;--surf:#fff;--ln:#7d859c;--tx:#14171f;--acc:#0055cc;--acc-fg:#fff;--hov:#dfe6f5;--dng:#c4213f;color-scheme:light}
+.dp-p button,.dp-p input,.dp-p select{font:inherit;color:inherit}
+.dp-p svg{display:block;flex:none}
+.dp-header{display:flex;align-items:center;gap:8px;height:44px;padding:0 8px 0 12px;background:var(--surf);border-bottom:1px solid var(--ln);cursor:grab}
+.dp-logo-img{width:20px;height:20px}.dp-logo-tx{font-size:14px;font-weight:700;margin-right:auto}
+.dp-body{overflow:auto}.dp-sec{display:grid;gap:8px;padding:12px;border-bottom:1px solid var(--ln)}.collapsed .dp-body{display:none}.collapsed .dp-header{border-bottom:0}.collapsed .dp-chev{transform:rotate(180deg)}
+/* 押せるもの */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:32px;height:32px;padding:0 10px;border:1px solid var(--ln);border-radius:4px;background:var(--surf);font-weight:600!important;white-space:nowrap;cursor:pointer}
+.bt:hover,.bt.hov{background:var(--hov)}.bt:disabled{opacity:.45;cursor:default}
+.bt.on,.bt.main{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
+.bt.sq{padding:0;width:32px}.bt.plain{border-color:transparent;background:none}.bt.plain:hover{background:var(--hov)}.bt.dng{color:var(--dng)}
+.dp-p :focus-visible,.foc{outline:2px solid var(--tx)!important;outline-offset:2px}
+/* 表示のオン・オフ */
+.dp-track{width:40px;height:24px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);padding:3px;display:block}.dp-thumb{display:block;width:16px;height:16px;border-radius:50%;background:var(--ln)}
+.ck .dp-track{background:var(--acc);border-color:var(--acc)}.ck .dp-thumb{background:var(--acc-fg);transform:translateX(16px)}
+/* 画像の一覧 */
+.dp-shead{display:flex;align-items:center;gap:4px;min-height:32px}.dp-slabel{font-weight:700;margin-right:auto}
+.dp-ll{display:grid;gap:4px}.dp-li{display:flex;align-items:center;gap:8px;height:48px;padding:0 4px;border:1px solid var(--ln);border-radius:4px;background:var(--surf);cursor:pointer}
+.dp-li.active{background:var(--acc);border-color:var(--acc);color:var(--acc-fg)}
+.dp-reorder{display:grid}.dp-orderbtn{width:24px;height:20px;border:0;border-radius:3px;background:none;display:grid;place-items:center;cursor:pointer}.dp-orderbtn:disabled{opacity:.4}
+.dp-th{width:36px;height:28px;border-radius:2px;border:1px solid var(--ln);object-fit:cover;background:#fff}
+.dp-linfo{flex:1;min-width:0}.dp-lname{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dp-lmeta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp-layer-actions{display:flex}.dp-layer-actions button{width:30px;height:32px;border:0;border-radius:4px;background:none;display:grid;place-items:center;cursor:pointer}.dp-layer-actions button:hover{background:rgba(127,140,170,.35)}
+.dp-li.hid .dp-th,.dp-li.hid .dp-linfo{opacity:.7}
+.two{display:grid;grid-template-columns:auto 1fr;gap:8px}
+.dp-empty{display:grid;gap:8px;padding:20px 12px;border:1px dashed var(--ln);border-radius:4px;text-align:center}
+/* 調整 */
+.dp-row{display:grid;grid-template-columns:56px 1fr;gap:8px;align-items:center}.dp-row>div{display:flex;gap:4px;align-items:center;min-width:0}.dp-cl{font-weight:600}
+.fi{height:32px;min-width:0;flex:1;border:1px solid var(--ln);border-radius:4px;background:var(--surf);display:flex;align-items:center;padding:0 8px;white-space:nowrap}
+.fi input{width:100%;min-width:0;border:0;background:none;outline:0;text-align:right}.fi.tx input{text-align:left}.fi span{padding-left:3px}
+.dp-sel{height:32px;flex:1;min-width:0;border:1px solid var(--ln);border-radius:4px;background:var(--surf);padding:0 8px;font-weight:600!important}
+.dp-p .diff .dp-sel{background:#000;color:#ffaa33;border-color:#ffaa33}
+.dp-sl{-webkit-appearance:none;flex:1;min-width:0;height:32px;background:none;cursor:pointer}
+.dp-sl::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--acc) var(--v),var(--ln) var(--v))}
+.dp-sl::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7px;border-radius:50%;background:var(--acc);border:2px solid var(--surf)}
+.axis{flex:1;display:flex;align-items:center;gap:4px;min-width:0}.axis+.axis{margin-left:6px}.axis .bt.sq{width:28px;min-width:28px}.axis .fi{padding:0 6px}.axis b{width:10px}
+.thr{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.grd{display:grid;grid-template-columns:1fr 84px;gap:8px}
+.dp-foot{display:flex;align-items:center;gap:4px;padding:6px 8px;background:var(--surf)}.dp-foot .dp-sel{flex:none;width:112px;border-color:transparent;font-weight:400!important}.dp-foot .bt{font-weight:400!important}.dp-foot .bt:last-child{margin-left:auto}

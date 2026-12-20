@@ -1,3 +1,17 @@
 .DS_Store
 node_modules/
 .wrangler/
+
+# Site work: third-party reference captures, private notes, and output the scripts rebuild
+work/_kit/
+work/kit.png
+work/参考/
+work/参考メモ.md
+work/参考3サイト.png
+work/比較_参考と完成.png
+work/最初の画面.png
+work/完成/
+work/提出/
+work/撮影/出力*/
+work/動き_録画.mp4
+work/点検ログ.txt

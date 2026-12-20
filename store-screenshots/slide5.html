@@ -1,154 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<title>DiffPixel — Store slide 5</title>
-<script>
-  document.documentElement.lang =
-    new URLSearchParams(location.search).get('lang') === 'ja' ? 'ja' : 'en';
-</script>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;800&display=block" rel="stylesheet" />
-<link rel="stylesheet" href="register.css" />
+<meta charset="UTF-8">
+<title>DiffPixel - Store screenshot 5</title>
+<script>document.documentElement.lang = new URLSearchParams(location.search).get('lang') === 'ja' ? 'ja' : 'en';</script>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=block" rel="stylesheet">
+<link rel="stylesheet" href="register.css">
 <style>
-  body { width: 1280px; height: 800px; }
-
-  .stage {
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: 480px 1fr;
-    gap: 70px;
-    align-items: center;
-    height: 100%;
-    padding: 0 84px;
-  }
-
-  .copy .eyebrow { margin-bottom: 30px; }
-
-  h2 { font-size: 52px; margin-bottom: 26px; white-space: nowrap; }
-  html[lang="ja"] h2 { font-size: 50px; }
-
-  .copy .lead { max-width: 380px; color: var(--muted); font-size: 16px; }
-
-  .panel-right { position: relative; }
-
-  .capability-index {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
-    border: 1px solid var(--line);
-    background: rgba(17, 19, 29, .7);
-    list-style: none;
-  }
-
-  .capability-index li {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 21px 26px;
-    border-bottom: 1px solid var(--line);
-    font-family: var(--display);
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -.02em;
-  }
-
-  html[lang="ja"] .capability-index li { font-size: 18px; letter-spacing: 0; }
-
-  .capability-index li:nth-child(odd) { border-right: 1px solid var(--line); }
-  .capability-index li:nth-last-child(-n+2) { border-bottom: 0; }
-
-  .capability-index li span {
-    color: var(--cyan);
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 700;
-  }
-
-  .privacy-strip {
-    display: flex;
-    gap: 0;
-    margin-top: 26px;
-    border: 1px solid var(--line);
-    background: rgba(17, 19, 29, .7);
-  }
-
-  .privacy-strip > div {
-    flex: 1;
-    padding: 18px 26px 20px;
-    border-right: 1px solid var(--line);
-  }
-
-  .privacy-strip > div:last-child { border-right: 0; }
-
-  .privacy-strip dt {
-    margin-bottom: 6px;
-    color: var(--quiet);
-    font-family: var(--mono);
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-  }
-
-  html[lang="ja"] .privacy-strip dt { letter-spacing: .05em; }
-
-  .privacy-strip dd {
-    font-family: var(--display);
-    font-size: 18px;
-    font-weight: 800;
-    letter-spacing: -.02em;
-    white-space: nowrap;
-  }
-
-  .privacy-strip dd.on { color: var(--cyan); }
+.panels{width:1280px;height:800px;padding:0 48px;background:var(--pale);display:grid;grid-template-columns:1fr 376px 376px;gap:24px;align-items:center}
+.panels img{width:376px;height:557px}
+.say{display:grid;gap:40px;padding-right:8px}h1{font-size:38px;line-height:1.35}html[lang=en] h1{font-size:32px}
+dl{display:grid;gap:24px}html[lang=en] dl[data-l=ja],html[lang=ja] dl[data-l=en]{display:none}dt{font-weight:700}dd{margin:0;font-size:18px}
 </style>
 </head>
-<body>
-  <div class="canvas-grid"></div>
-  <span class="ruler-top"></span>
-  <span class="ruler-left"></span>
-
-  <div class="stage">
-    <div class="copy">
-      <p class="eyebrow" data-lang="en">Panel / 08 controls</p>
-      <p class="eyebrow" data-lang="ja">ツール / 08 コントロール</p>
-
-      <h2 class="drift-title" data-lang="en" data-drift-text="One panel.&#10;Every check.">One panel.<br />Every check.</h2>
-      <h2 class="drift-title" data-lang="ja" data-drift-text="一つのパネルに、&#10;すべての確認。">一つのパネルに、<br />すべての確認。</h2>
-
-      <p class="lead" data-lang="en">Enough control to inspect the detail. Little enough interface to stay out of the way.</p>
-      <p class="lead" data-lang="ja">細部を確認できるだけの精度。作業を邪魔しないだけの小さなインターフェース。</p>
-    </div>
-
-    <div class="panel-right">
-      <ol class="capability-index" data-lang="en">
-        <li><span>01</span>Layers</li><li><span>02</span>Blend</li>
-        <li><span>03</span>Opacity</li><li><span>04</span>X / Y</li>
-        <li><span>05</span>Scale</li><li><span>06</span>Grid</li>
-        <li><span>07</span>Shortcuts</li><li><span>08</span>Themes</li>
-      </ol>
-      <ol class="capability-index" data-lang="ja">
-        <li><span>01</span>レイヤー</li><li><span>02</span>合成</li>
-        <li><span>03</span>不透明度</li><li><span>04</span>X / Y</li>
-        <li><span>05</span>スケール</li><li><span>06</span>グリッド</li>
-        <li><span>07</span>ショートカット</li><li><span>08</span>テーマ</li>
-      </ol>
-
-      <dl class="privacy-strip" data-lang="en">
-        <div><dt>01 / Upload</dt><dd>None</dd></div>
-        <div><dt>02 / Analytics</dt><dd>None</dd></div>
-        <div><dt>03 / Storage</dt><dd class="on">On device</dd></div>
-      </dl>
-      <dl class="privacy-strip" data-lang="ja">
-        <div><dt>01 / アップロード</dt><dd>なし</dd></div>
-        <div><dt>02 / アクセス解析</dt><dd>なし</dd></div>
-        <div><dt>03 / 保存場所</dt><dd class="on">端末内</dd></div>
-      </dl>
-    </div>
-  </div>
-
-  <div class="canvas-grain"></div>
+<body class="panels">
+<div class="say"><h1 data-l="ja">調整は、ページの<br>上のパネルで。</h1><h1 data-l="en">Adjust it from a<br>panel on the page.</h1><dl data-l="ja"><div><dt>複数の画像を重ねる</dt><dd>並べ替え、固定、非表示、削除はレイヤーごとに。</dd></div><div><dt>余白を測る</dt><dd>2〜128px幅のグリッドをページ全体に重ねられます。</dd></div><div><dt>画像は端末の中だけ</dt><dd>外部へ送らず、アクセス解析も広告もありません。</dd></div></dl><dl data-l="en"><div><dt>Stack several images</dt><dd>Reorder, lock, hide or remove each layer.</dd></div><div><dt>Measure spacing</dt><dd>Lay a 2px to 128px grid over the whole page.</dd></div><div><dt>Images stay on your device</dt><dd>Nothing is sent out. No analytics, no ads.</dd></div></dl></div>
+<img data-l="ja" src="../site/img/panel-ja-light.webp" alt=""><img data-l="ja" src="../site/img/panel-ja-dark.webp" alt=""><img data-l="en" src="../site/img/panel-en-light.webp" alt=""><img data-l="en" src="../site/img/panel-en-dark.webp" alt="">
 </body>
 </html>
