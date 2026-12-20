@@ -77,6 +77,17 @@ DiffPixel uses a small set of Chrome extension permissions:
 
 ## Release Log
 
+### 1.2.0
+
+- Redesigned the floating panel: text is 13px or larger, controls are grouped by task, and the light and dark themes share one set of colors.
+- Moved Add image and Paste from clipboard under the layer list, and moved language, theme, and the manual link to the bottom of the panel.
+- Put X and Y on one row, with up and down buttons for Y.
+- Fixed Difference blending on pages that do not set a background color. Matching areas now turn black there too.
+- Fixed text spacing and line height from the page leaking into the panel.
+- Corrected the tooltips of the `0.5x` and `2x` buttons, which multiply the current scale.
+- Pointed the in-panel manual link to `diffpixel.ritastella.com`.
+- Generated the Chrome Web Store release ZIP as `dist/DiffPixel-1.2.0.zip`.
+
 ### 1.1.0
 
 - Added file URL support to the panel's site-matching logic, so the floating panel can be restored and toggled correctly on `file://` pages (previously only `http`/`https` pages were recognized).
@@ -138,7 +149,7 @@ DiffPixel uses a small set of Chrome extension permissions:
 - `Alt` + `G` toggles the grid.
 - `Alt` + `H` toggles the selected layer visibility.
 - `Alt` + `L` toggles the selected layer lock.
-- `Alt` + `,` and `Alt` + `.` scale the selected layer by `0.5x` and `2x`.
+- `Alt` + `,` and `Alt` + `.` set the selected layer's scale to `0.5x` and `2x`.
 - `Alt` + `;` and `Alt` + `-` adjust scale by `+0.1` and `-0.1`.
 - `Alt` + `0` resets the selected layer.
 - `Alt` + `C` centers the selected layer.

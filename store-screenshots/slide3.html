@@ -1,58 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<title>DiffPixel — Store slide 3</title>
-<script>
-  document.documentElement.lang =
-    new URLSearchParams(location.search).get('lang') === 'ja' ? 'ja' : 'en';
-</script>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;800&display=block" rel="stylesheet" />
-<link rel="stylesheet" href="register.css" />
-<style>
-  body { width: 1280px; height: 800px; }
-
-  .bleed {
-    position: absolute;
-    inset: 0;
-  }
-
-  .bleed img { width: 100%; height: 100%; object-fit: cover; }
-
-  .caption-plate {
-    bottom: 56px;
-    left: 56px;
-    width: 470px;
-    padding: 30px 34px 32px;
-  }
-
-  .caption-plate .step-number { display: block; margin-bottom: 14px; }
-
-  .caption-plate h3 { font-size: 32px; line-height: 1.06; margin-bottom: 14px; letter-spacing: -.03em; }
-  html[lang="ja"] .caption-plate h3 { font-size: 27px; line-height: 1.3; letter-spacing: -.01em; }
-
-  .caption-plate p { color: var(--muted); font-size: 14.5px; }
-</style>
+<meta charset="UTF-8">
+<title>DiffPixel - Store screenshot 3</title>
+<script>document.documentElement.lang = new URLSearchParams(location.search).get('lang') === 'ja' ? 'ja' : 'en';</script>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=block" rel="stylesheet">
+<link rel="stylesheet" href="register.css">
 </head>
-<body>
-  <figure class="bleed">
-    <img src="../docs/home-align.webp" alt="" />
-  </figure>
-
-  <div class="caption-plate">
-    <div data-lang="en">
-      <span class="step-number">02 / Align</span>
-      <h3>Align it. Down to one pixel.</h3>
-      <p>Nudge X and Y, tune scale and opacity, then keep the page visible while the reference settles into place.</p>
-    </div>
-    <div data-lang="ja">
-      <span class="step-number">02 / 整列</span>
-      <h3>1px単位で、合わせる。</h3>
-      <p>X・Y、スケール、不透明度を調整。実装ページを見たまま、参照画像を正しい位置へ合わせます。</p>
-    </div>
-  </div>
-
-  <div class="canvas-grain"></div>
+<body class="shot">
+<header><div><h1 data-l="ja">1pxずつ、<br>合わせる。</h1><h1 data-l="en">Line it up,<br>1px at a time.</h1></div><div><p data-l="ja">重ねた画像は、矢印キーで1px、Shiftを押しながらなら10px動きます。</p><p data-l="en">Arrow keys move the image by 1px, or 10px with Shift.</p></div></header>
+<img class="screen" data-l="ja" src="../site/img/n4-ja-pc.webp" alt=""><img class="screen" data-l="en" src="../site/img/n4-en-pc.webp" alt="">
 </body>
 </html>

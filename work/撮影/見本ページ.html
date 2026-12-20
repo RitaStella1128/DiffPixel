@@ -1,0 +1,25 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>撮影用の見本</title>
+<style>
+*{box-sizing:border-box;margin:0}body{background:#fff;color:#14171f;font:16px/1.6 -apple-system,"Hiragino Sans",sans-serif;height:720px;position:relative;overflow:hidden}
+.a{position:absolute}.logo{left:96px;top:34px;font-weight:700;font-size:19px}.nav{top:36px;font-size:15px}
+h1{left:96px;top:124px;font-size:44px;line-height:1.3;font-weight:700;white-space:nowrap}.lead{left:96px;top:196px;width:300px}
+label{left:96px;font-size:14px;font-weight:600}.in{left:96px;width:288px;height:48px;border:2px solid #14171f;padding:10px 14px}
+.btn{left:96px;top:528px;width:288px;height:60px;background:#0055cc;color:#fff;font-weight:700;font-size:18px;display:grid;place-items:center}
+.seat{width:38px;height:38px;background:#0055cc}.t{background:#d5d9e3}.s{background:#14171f}.cap{font-size:14px;font-weight:600}
+.impl .btn{left:102px}.impl .row3{margin-top:4px}.impl .in2{height:52px}.impl .n2{margin-left:3px}
+@media(max-width:500px){.nav,.lead,label,.in,.cap,.hide{display:none}.logo{left:24px;top:16px;font-size:16px}h1{left:24px;top:46px;font-size:28px}
+.btn{left:24px;top:290px;width:342px;height:48px;font-size:16px}.impl .btn{left:30px}.seat{width:27px;height:27px}.impl .row3{margin-top:4px}}
+</style><body>
+<div class="a logo" data-en="Kitamachi Library">北町図書館</div><div class="a nav" style="left:470px" data-en="Hours">開館日</div><div class="a nav n2" style="left:560px" data-en="Seats">閲覧席</div><div class="a nav" style="left:650px" data-en="Guide">利用案内</div>
+<h1 class="a" data-en="Book a seat">席を予約する</h1><p class="a lead" data-en="Choose an open seat. Blue seats can be booked.">空いている席を選んでください。青い席が予約できます。</p>
+<label class="a" style="top:288px" data-en="Date">利用日</label><div class="a in" style="top:314px" data-en="Sat, April 18">4月18日（土）</div>
+<label class="a" style="top:392px" data-en="Library card number">利用者番号</label><div class="a in in2" style="top:418px">0000-0000</div>
+<div class="a btn" data-en="Book this seat">この席を予約する</div>
+<div id="m"></div><div class="a cap" style="left:470px;top:596px" data-en="Window">窓側</div><div class="a cap" style="left:918px;top:596px" data-en="Entrance">入口側</div>
+<script>
+const q=new URLSearchParams(location.search);if(q.get('v')==='impl')document.body.classList.add('impl');
+if(q.get('l')==='en'){document.documentElement.lang='en';document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset.en)}
+const sp=innerWidth<=500,taken=new Set([3,4,14,21,22,30,41,47,52,53,60,66]),m=document.getElementById('m');
+for(let r=0;r<(sp?5:8);r++)for(let c=0;c<10;c++){const i=r*10+c,d=document.createElement('div');d.className='a seat row'+r+(taken.has(i)?' t':'')+(i===36?' s':'');
+d.style.left=sp?24+c*35+'px':470+c*52+(c>4?8:0)+'px';d.style.top=sp?100+r*35+(r>3?6:0)+'px':124+r*56+(r>3?12:0)+'px';m.append(d)}
+</script></body></html>
