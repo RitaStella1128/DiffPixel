@@ -1,0 +1,68 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DiffPixel デザインキット</title>
+<link href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--ink:#14171f;--blue:#0055cc;--black:#000;--drift:#ffaa33;--pale:#f2f3f8}
+*{box-sizing:border-box;margin:0}body{background:var(--white);color:var(--ink);font:400 17px/1.75 "LINE Seed JP",sans-serif;letter-spacing:.02em}
+.w{padding:0 96px}section,section.w{padding-top:72px;padding-bottom:72px}h2{font-size:40px;line-height:1.35;font-weight:700;letter-spacing:0;margin-bottom:32px}h3{font-size:22px;line-height:1.4;margin-bottom:12px}
+p{max-width:40em}img{display:block;width:100%;height:auto}
+.h1{font-size:72px;line-height:1.25;font-weight:800;letter-spacing:0}
+.top{display:flex;align-items:center;gap:16px;padding-top:40px;font-weight:700;font-size:24px}.top img{width:40px}
+.hero{display:grid;grid-template-columns:1fr 400px;gap:64px;align-items:end;padding-top:56px;padding-bottom:48px}
+.b{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 28px;border-radius:4px;font:700 17px/1 "LINE Seed JP";letter-spacing:.02em;border:1px solid var(--blue);background:var(--blue);color:#fff}
+.b.h{background:#0047ab}.b.p{background:#003a8c;transform:translateY(1px)}.b.fo{outline:3px solid var(--ink);outline-offset:3px}.b2{background:#fff;color:var(--ink);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end}.row>div{display:grid;gap:8px;justify-items:start}
+.col{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}.sw{height:112px;border:1px solid var(--ink);margin-bottom:12px}.col b{display:block}
+.k{background:#000;color:#fff}.k .d{color:var(--drift)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--ink);vertical-align:top;font-weight:400}th{font-weight:700}
+li{margin-bottom:8px}ul,ol{padding-left:1.4em}
+/* 本体パネルの部品（改修案） */
+.pn{--bg:#f2f3f8;--sf:#fff;--ln:#7d859c;--tx:#14171f;--ac:#0055cc;--af:#fff;--dg:#c4213f;width:376px;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:6px;font:400 13px/1.4 -apple-system,"Hiragino Sans",sans-serif;letter-spacing:0;overflow:hidden}
+.pn.dk{--bg:#14171f;--sf:#232835;--ln:#78829b;--tx:#fff;--ac:#7db0ff;--af:#0a1020;--dg:#ff8a9c}
+.pn>div{padding:12px;display:grid;gap:8px}.pn .hd{background:var(--sf);border-bottom:1px solid var(--ln);display:flex;align-items:center;font-weight:700;font-size:14px}.pn .hd img{width:20px}
+.r{display:grid;grid-template-columns:72px 1fr;gap:8px;align-items:center}.f,.bt{height:32px;border:1px solid var(--ln);border-radius:4px;background:var(--sf);padding:0 10px;display:flex;align-items:center}
+.bt{justify-content:center;font-weight:600}.n{justify-content:flex-end;font-variant-numeric:tabular-nums}.ly{background:var(--ac);color:var(--af);border-radius:4px;padding:8px 10px;font-weight:600;display:flex;justify-content:space-between}
+.df{background:#000;color:#ffaa33;border-color:#ffaa33;font-weight:700}.sl{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--ac) 60%,var(--ln) 60%);position:relative}.sl:after{content:"";position:absolute;left:calc(60% - 8px);top:-6px;width:16px;height:16px;border-radius:50%;background:var(--ac)}
+.g{display:flex;gap:8px}.g>*{flex:1}.dg{color:var(--dg);border-color:var(--dg)}
+</style></head><body>
+<div class="w top"><img src="../icons/icon128.png" alt="">DiffPixel デザインキット</div>
+<div class="w"><p>この約束でページを組みます。1〜6がHP、7が次に改修する拡張機能の本体です。</p></div>
+
+<div class="w hero"><div class="h1">合えば、黒。<br>ズレだけが、残る。</div><div><p style="margin-bottom:24px">デザイン画像を実際のページに重ねて、実装のズレを見つけるChrome拡張機能です。</p><span class="b">Chrome に追加</span><p style="margin-top:12px">無料。登録もいりません。</p></div></div>
+<img src="撮影/出力/差分_ja_light.png" alt="差分表示。一致した所は黒く、ずれたボタンと席の列に色の差が残っている">
+<div class="w" style="padding-top:16px"><p style="max-width:none">1. 最初の画面の組み方。見本のページで、実際の拡張機能（1.1.0）を動かして撮影しました。枠は付けず、画面の幅いっぱいに置きます。残る色は元の色の差で決まり、灰色の席のように差が小さいズレは暗く残ります。</p></div>
+
+<section class="w"><h2>2. 実画面の3つの状態</h2><div class="two"><div><img src="撮影/出力/重ねる_ja_light.png" alt="重ねた状態" style="border:1px solid var(--ink)"><h3 style="margin-top:12px">重ねる</h3><p>白い地に続けて置く。ズレは二重に見える。</p></div><div><img src="撮影/出力/直した後_ja_light.png" alt="直した後の状態"><h3 style="margin-top:12px">直した後</h3><p>全部が黒くなる。最後の「Chrome に追加」は、この黒い面の上に置く。</p></div></div></section>
+
+<section class="w"><h2>3. 色は、差分の計算から決める</h2><div class="col">
+<div><div class="sw" style="background:#fff"></div><b>白 #FFFFFF</b>地。実装中のページの色</div>
+<div><div class="sw" style="background:var(--ink)"></div><b>墨 #14171F</b>文字と細い線</div>
+<div><div class="sw" style="background:var(--blue)"></div><b>青 #0055CC</b>押せるものだけ。今のパネルの青</div>
+<div><div class="sw" style="background:#000"></div><b>黒 #000000</b>差分の面だけ。一致した所の色</div>
+<div><div class="sw" style="background:var(--drift)"></div><b>橙 #FFAA33</b>白地の青がずれたときに残る色。黒い面の上でだけ使う</div>
+<div><div class="sw" style="background:var(--pale)"></div><b>淡 #F2F3F8</b>パネルと区切りの面</div></div>
+<p style="margin-top:32px;max-width:none">白 − 青 ＝ 橙（255−0、255−85、255−204）。白い地の上で青いボタンがずれると、差分にはこの橙が残ります。残る色はページの色によって変わるので、「ズレは橙になる」とは書きません。</p></section>
+
+<section class="w"><h2>4. 文字</h2><div class="h1">見出し大 72px</div><div style="font-size:40px;font-weight:700;line-height:1.35;margin:16px 0">見出し中 40px　1pxずつ、合わせる。</div><p>本文 17px、行間1.75。矢印キーで1px、Shiftを押しながらで10px動きます。書体はHP全体で LINE Seed JP だけを使い、太さで差を付けます。灰色の小さい補足文は使いません。</p></section>
+
+<section class="w" style="background:var(--pale)"><h2>5. ボタンと料金</h2><div class="row"><div><span class="b">Chrome に追加</span>通常</div><div><span class="b h">Chrome に追加</span>乗せたとき</div><div><span class="b p">Chrome に追加</span>押したとき</div><div><span class="b fo">Chrome に追加</span>キー操作で選択中</div><div><span class="b b2">使い方を読む</span>副ボタン</div></div>
+<p style="margin-top:32px;max-width:none">主ボタンの行き先はChrome ウェブストア、副ボタンはマニュアル。料金は表にせず、主ボタンのすぐ下に本文と同じ大きさで「無料。登録もいりません。」と書きます。</p></section>
+
+<section class="w"><h2>6. 動き</h2><table><tr><th>どこ<th>種類<th>どう動く</tr>
+<tr><td>最初の画面<td>実画面の切り替え<td>「重ねる」から「差分」へ1回だけ変わり、白い面が黒くなる。あとは自分で切り替える</tr>
+<tr><td>位置合わせ<td>操作の体験<td>左右キーかボタンを押すたび、1pxずつ撮った実画面に変わり、残った色が減っていく</tr>
+<tr><td>使い方<td>実画面の切り替え<td>手順を選ぶと、その手順の実画面に変わる</tr>
+<tr><td>ボタン<td>押した反応<td>色が濃くなり、1px沈む</tr></table>
+<p style="margin-top:24px;max-width:none">動く場所は4つ（参考3件は1〜19）。下からふわっと出る動きは0。端末で「動きを減らす」を選んだ人には、切り替えだけを残します。</p></section>
+
+<section class="k"><div class="w"><h2>7. 本体パネルへ引き継ぐ約束</h2><p style="margin:-16px 0 32px">次の改修案の見本です。実画面ではありません。</p><div style="display:grid;grid-template-columns:376px 376px 1fr;gap:40px;align-items:start">
+<div class="pn"><div class="hd"><img src="../icons/icon48.png" alt="">DiffPixel</div><div><div class="ly"><span>design.png</span><span>100%</span></div><div class="r">合成<span class="f df">差の絶対値</span></div><div class="r">不透明度<span class="sl"></span></div><div class="r">X<span class="f n">0 px</span></div><div class="g"><span class="bt">リセット</span><span class="bt">中央</span><span class="bt dg">全削除</span></div></div></div>
+<div class="pn dk"><div class="hd"><img src="../icons/icon48.png" alt="">DiffPixel</div><div><div class="ly"><span>design.png</span><span>100%</span></div><div class="r">合成<span class="f df">差の絶対値</span></div><div class="r">不透明度<span class="sl"></span></div><div class="r">X<span class="f n">0 px</span></div><div class="g"><span class="bt">リセット</span><span class="bt">中央</span><span class="bt dg">全削除</span></div></div></div>
+<ul><li>文字は13px以上（今は9.5〜12px）</li><li>線は1px、角は4px（今は線2〜4px、角0）</li><li>青は選択中と操作、<span class="d">橙は差分の表示中だけ</span></li><li>書体は端末の標準。他人のページに書体を読み込ませない</li></ul></div></div></section>
+
+<section class="w"><h2>参考との関係</h2><table><tr><th>項目<th>参考3件<th>このキット<th>理由</tr>
+<tr><td>見出し大<td>48〜94px<td>72px<td>範囲の中</tr><tr><td>見出し中<td>24〜52px<td>40px<td>範囲の中</tr><tr><td>本文の行間<td>1.5〜1.6倍<td>1.75倍<td>日本語は詰まって見えるため広くする</tr><tr><td>セクションの上下<td>90〜176px<td>144px<td>範囲の中</tr><tr><td>左右の余白<td>90〜123px<td>96px<td>範囲の中</tr><tr><td>主ボタンの高さ<td>40〜80px<td>56px<td>範囲の中</tr></table>
+<div class="two" style="margin-top:48px"><div><h3>参考から外す3点</h3><ol><li>途中で地が真っ黒に変わる。一致した所は黒になる、という製品の動きそのものだから</li><li>実画面にブラウザ風の枠を付けない。ページの上で直接使う道具だから</li><li>機能をアイコンで並べない。ズレが消えるまでの操作を実画面で見せるから</li></ol></div>
+<div><h3>使わないもの</h3><ul><li>PerfectPixel：桃色、風景画を重ねる枠、6個の機能並び、利用者の声</li><li>Over.fig：紫の塗り、虹色のぼかし、傾いた札</li><li>Inspecta：縦線とつまみの左右分割、方眼の地、極端に大きいボタン</li></ul></div></div>
+<p style="margin-top:40px;max-width:none">参考：PerfectPixel（https://www.welldonecode.com/perfectpixel/）の型を借りています。実画面・文章・ロゴは使いません。</p></section>
+</body></html>

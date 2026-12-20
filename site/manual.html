@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual — DiffPixel</title>
+<meta name="description" content="How to use DiffPixel: open the panel, overlay images, blend modes, the grid, keyboard shortcuts, and saved settings.">
+<script>(function(h,n){document.documentElement.lang=/^ja(-|$)/.test(h)?'ja':/^en(-|$)/.test(h)||/^(demo|workflow|how|capabilities|features|privacy|contact)$/.test(h)?'en':/^ja/i.test(n)?'ja':'en'})(location.hash.slice(1),navigator.language)</script>
+<link rel="canonical" href="https://diffpixel.ritastella.com/manual.html">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/icon16.png">
+<link rel="apple-touch-icon" href="icons/icon128.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="DiffPixel">
+<meta property="og:title" content="Manual — DiffPixel"><meta property="og:description" content="How to use DiffPixel: open the panel, overlay images, blend modes, the grid, keyboard shortcuts, and saved settings.">
+<meta property="og:url" content="https://diffpixel.ritastella.com/manual.html"><meta property="og:image" content="https://diffpixel.ritastella.com/img/og.png">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body data-title-ja="マニュアル — DiffPixel" data-title-en="Manual — DiffPixel" data-desc-ja="DiffPixelの使い方。パネルの開き方、画像の重ね方、合成モード、グリッド、キーボードショートカット、保存と復元。" data-desc-en="How to use DiffPixel: open the panel, overlay images, blend modes, the grid, keyboard shortcuts, and saved settings.">
+<a class="skip" href="#main"><span data-l="ja">本文へ</span><span data-l="en">Skip to content</span></a>
+<header class="top w">
+<a class="brand" href="./" data-page="./"><img src="icons/icon128.png" alt="" width="30" height="30">DiffPixel</a>
+<nav aria-label="Main"><a href="./" data-page="./"><span data-l="ja">トップ</span><span data-l="en">Home</span></a><a href="manual.html" data-page="manual.html" aria-current="page"><span data-l="ja">マニュアル</span><span data-l="en">Manual</span></a><a href="privacy.html" data-page="privacy.html"><span data-l="ja">プライバシー</span><span data-l="en">Privacy</span></a></nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" aria-pressed="false" lang="ja" aria-label="日本語">JA</button><button type="button" data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button></div>
+<a class="b" href="https://chromewebstore.google.com/detail/eemgphmnhbckaohalcbcamgbpcpnokfh"><span data-l="ja">Chrome に追加</span><span data-l="en">Add to Chrome</span></a>
+</header>
+<main id="main" tabindex="-1">
+<div data-l="ja" lang="ja"><article class="doc w">
+        <header>
+          <h1 id="ja-manual-title">操作マニュアル</h1>
+          
+          <p>パネルを開いてから、画像を重ね、ズレを確かめるまでの操作を順に説明します。</p>
+        </header>
+
+        <nav aria-label="マニュアルの章">
+          <a href="#ja-start">パネルを開く</a>
+          <a href="#ja-layers">参照画像を追加する</a>
+          <a href="#ja-adjust">位置と見え方を合わせる</a>
+          <a href="#ja-grid">グリッドで余白を確かめる</a>
+          <a href="#ja-shortcuts">キーボードショートカット</a>
+          <a href="#ja-access">保存と復元</a>
+        </nav><div>
+
+        <section id="ja-start">
+          <h2>パネルを開く</h2>
+          <ol>
+            <li>確認したいWebページを開きます。</li>
+            <li>Chrome の DiffPixel 拡張機能アイコンをクリックします。</li>
+            <li>ページ内にフローティングパネルが表示されます。</li>
+            <li>もう一度クリックすると、そのサイトでの表示を切り替えられます。</li>
+          </ol>
+          <p>Chromeの内部ページや制限されたページでは、ブラウザの仕様により拡張機能を実行できません。</p>
+          <figure><picture><source media="(max-width:500px)" srcset="img/add-ja-sp.webp" width="780" height="1880"><img src="img/add-ja-pc.webp" width="2880" height="1360" alt="画像を入れる前。予約ページの上に、画像の追加を待つDiffPixelのパネルが出ている" loading="lazy"></picture><figcaption>パネルを開いた直後。まだ画像は入っていません</figcaption></figure>
+        </section>
+
+        <section id="ja-layers">
+          <h2>参照画像を追加する</h2>
+          <ul>
+            <li><strong>画像を追加</strong>から画像ファイルを選択します。</li>
+            <li>画像をパネルへ直接ドラッグ&amp;ドロップします。</li>
+            <li>画像をコピーしてページ上で貼り付けるか、<strong>クリップボードから貼り付け</strong>を押します。</li>
+          </ul>
+          <h3>レイヤー一覧</h3>
+          <p>各レイヤーの並び替え、固定、表示切替、名前変更、選択、削除ができます。<strong>全削除</strong>で現在のサイトに保存されたレイヤーをまとめて削除できます。</p>
+          <figure><picture><source media="(max-width:500px)" srcset="img/overlay-ja-sp.webp" width="780" height="1880"><img src="img/overlay-ja-pc.webp" width="2880" height="1360" alt="デザイン画像を半透明で重ねた予約ページ。ボタンと席の4列目が二重に見える" loading="lazy"></picture><figcaption>画像を入れて、半透明で重ねた状態</figcaption></figure>
+        </section>
+
+        <section id="ja-adjust">
+          <h2>位置と見え方を合わせる</h2>
+          <ul>
+            <li><strong>名前:</strong> 選択中のレイヤー名を変更します。</li>
+            <li><strong>合成:</strong> 通常、反転、差の絶対値、乗算、スクリーン、オーバーレイ、ハードライト、除外を選べます。<strong>すべてに適用</strong>で全レイヤーへ反映します。</li>
+            <li><strong>不透明度:</strong> スライダーまたは数値入力で調整します。</li>
+            <li><strong>X / Y:</strong> 選択レイヤーをピクセル単位で動かします。</li>
+            <li><strong>スケール:</strong> 操作ボタン、プリセット、入力欄で倍率を変更します。</li>
+            <li><strong>リセット / 中央 / 幅に合わせる:</strong> 位置や倍率を素早く整えます。</li>
+          </ul>
+          <figure><picture><source media="(max-width:500px)" srcset="img/diff-ja-sp.webp" width="780" height="1880"><img src="img/diff-ja-pc.webp" width="2880" height="1360" alt="差分表示。一致した所は黒く、ずれたボタン、入力欄の下線、席の4列目だけに色が残っている" loading="lazy"></picture><figcaption>合成を「差の絶対値」、不透明度を100%にした状態</figcaption></figure>
+        </section>
+
+        <section id="ja-grid">
+          <h2>グリッドで余白を確かめる</h2>
+          <p><strong>グリッド</strong>をオンにすると、余白と整列を確認できます。有効にする前にピクセルサイズを設定し、ページの余白と見比べます。</p>
+          <p>パネルの一番下にある<strong>テーマ</strong>のボタンで、ライトとダークを切り替えられます。その左の言語メニューでは自動、英語、日本語を選択できます。</p>
+        </section>
+
+        <section id="ja-shortcuts">
+          <h2>キーボードショートカット</h2>
+          <table>
+            <thead><tr><th>操作</th><th>ショートカット</th></tr></thead>
+            <tbody>
+              <tr><td>選択中のレイヤーを1px移動</td><td><kbd>矢印キー</kbd></td></tr>
+              <tr><td>選択中のレイヤーを10px移動</td><td><kbd>Shift</kbd> + <kbd>矢印キー</kbd></td></tr>
+              <tr><td>選択レイヤーを切り替え</td><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd> / <kbd>K</kbd></td></tr>
+              <tr><td>合成モードを切り替え</td><td><kbd>Alt</kbd> + <kbd>B</kbd> の後に <kbd>;</kbd> / <kbd>-</kbd></td></tr>
+              <tr><td>不透明度を調整</td><td><kbd>Alt</kbd> + <kbd>A</kbd> の後に <kbd>;</kbd> / <kbd>-</kbd></td></tr>
+              <tr><td>グリッド切り替え</td><td><kbd>Alt</kbd> + <kbd>G</kbd></td></tr>
+              <tr><td>レイヤー表示/非表示</td><td><kbd>Alt</kbd> + <kbd>H</kbd></td></tr>
+              <tr><td>レイヤー固定/解除</td><td><kbd>Alt</kbd> + <kbd>L</kbd></td></tr>
+              <tr><td>0.50x / 2.00x に変更</td><td><kbd>Alt</kbd> + <kbd>,</kbd> / <kbd>Alt</kbd> + <kbd>.</kbd></td></tr>
+              <tr><td>スケールを0.1ずつ調整</td><td><kbd>Alt</kbd> + <kbd>;</kbd> / <kbd>Alt</kbd> + <kbd>-</kbd></td></tr>
+              <tr><td>リセット / 中央 / 幅に合わせる</td><td><kbd>Alt</kbd> + <kbd>0</kbd> / <kbd>C</kbd> / <kbd>W</kbd></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="ja-access">
+          <h2>保存と復元</h2>
+          <p>DiffPixelは、レイヤー設定、パネル設定、サイト単位の表示状態を端末内に保存します。有効なサイトでは、リロード後や同じホストの別ページでもパネルが復元されます。</p>
+          <p>ローカルの <code>file://</code> ページでは、Chromeの拡張機能詳細で<strong>ファイルのURLへのアクセスを許可する</strong>を有効にしてください。</p>
+        </section>
+      </div></article></div>
+<div data-l="en" lang="en"><article class="doc w">
+        <header>
+          <h1 id="en-manual-title">User Manual</h1>
+          
+          <p>How to open the panel, lay an image over the page, and check what differs.</p>
+        </header>
+
+        <nav aria-label="Chapters in this manual">
+          <a href="#en-start">Open the panel</a>
+          <a href="#en-layers">Add your reference</a>
+          <a href="#en-adjust">Match position and blending</a>
+          <a href="#en-grid">Check spacing with a grid</a>
+          <a href="#en-shortcuts">Keyboard shortcuts</a>
+          <a href="#en-access">Saving and restoring</a>
+        </nav><div>
+
+        <section id="en-start">
+          <h2>Open the panel</h2>
+          <ol>
+            <li>Open the web page you want to inspect.</li>
+            <li>Click the DiffPixel extension icon in Chrome.</li>
+            <li>The floating panel appears inside the page.</li>
+            <li>Click the icon again to hide or show DiffPixel for that site.</li>
+          </ol>
+          <p>Chrome internal pages and other restricted browser pages cannot run extensions.</p>
+          <figure><picture><source media="(max-width:500px)" srcset="img/add-en-sp.webp" width="780" height="1880"><img src="img/add-en-pc.webp" width="2880" height="1360" alt="Before adding an image: the DiffPixel panel waits for a file on top of a booking page" loading="lazy"></picture><figcaption>The panel right after opening, before any image is added</figcaption></figure>
+        </section>
+
+        <section id="en-layers">
+          <h2>Add your reference</h2>
+          <ul>
+            <li>Click <strong>Add image</strong> to choose one or more image files.</li>
+            <li>Drag and drop images directly onto the panel.</li>
+            <li>Copy an image and paste it on the page, or click <strong>Paste from clipboard</strong>.</li>
+          </ul>
+          <h3>Layer list</h3>
+          <p>Reorder, lock, hide, rename, select, or remove each layer. Use <strong>Clear all</strong> to remove every layer saved for the current site.</p>
+          <figure><picture><source media="(max-width:500px)" srcset="img/overlay-en-sp.webp" width="780" height="1880"><img src="img/overlay-en-pc.webp" width="2880" height="1360" alt="The booking page with the design laid over it at half opacity. The button and the fourth row of seats look doubled" loading="lazy"></picture><figcaption>An image added and laid over the page at half opacity</figcaption></figure>
+        </section>
+
+        <section id="en-adjust">
+          <h2>Match position and blending</h2>
+          <ul>
+            <li><strong>Name:</strong> rename the selected layer.</li>
+            <li><strong>Blend:</strong> choose Normal, Invert, Difference, Multiply, Screen, Overlay, Hard Light, or Exclusion. Use <strong>Apply to all</strong> to update every layer.</li>
+            <li><strong>Opacity:</strong> adjust transparency with the slider or percentage input.</li>
+            <li><strong>X / Y:</strong> move the selected layer by exact pixels.</li>
+            <li><strong>Scale:</strong> use the controls, presets, or input field.</li>
+            <li><strong>Reset / Center / Fit width:</strong> restore, center, or fit the selected layer.</li>
+          </ul>
+          <figure><picture><source media="(max-width:500px)" srcset="img/diff-en-sp.webp" width="780" height="1880"><img src="img/diff-en-pc.webp" width="2880" height="1360" alt="Difference view. Matching areas are black; color remains only on the shifted button, the edge of an input and the fourth row of seats" loading="lazy"></picture><figcaption>Blend set to Difference, with Opacity at 100%</figcaption></figure>
+        </section>
+
+        <section id="en-grid">
+          <h2>Check spacing with a grid</h2>
+          <p>Turn on <strong>Grid</strong> to check spacing and alignment. Set the pixel size before enabling it, then compare it with the spacing on the page.</p>
+          <p>Use the <strong>Theme</strong> button at the bottom of the panel to switch between light and dark. The language menu beside it offers Auto, English, and Japanese.</p>
+        </section>
+
+        <section id="en-shortcuts">
+          <h2>Keyboard shortcuts</h2>
+          <table>
+            <thead><tr><th>Action</th><th>Shortcut</th></tr></thead>
+            <tbody>
+              <tr><td>Move selected layer by 1px</td><td><kbd>Arrow</kbd></td></tr>
+              <tr><td>Move selected layer by 10px</td><td><kbd>Shift</kbd> + <kbd>Arrow</kbd></td></tr>
+              <tr><td>Switch selected layer</td><td><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd> / <kbd>K</kbd></td></tr>
+              <tr><td>Change blend mode</td><td><kbd>Alt</kbd> + <kbd>B</kbd>, then <kbd>;</kbd> / <kbd>-</kbd></td></tr>
+              <tr><td>Adjust opacity</td><td><kbd>Alt</kbd> + <kbd>A</kbd>, then <kbd>;</kbd> / <kbd>-</kbd></td></tr>
+              <tr><td>Toggle grid</td><td><kbd>Alt</kbd> + <kbd>G</kbd></td></tr>
+              <tr><td>Toggle layer visibility</td><td><kbd>Alt</kbd> + <kbd>H</kbd></td></tr>
+              <tr><td>Toggle layer lock</td><td><kbd>Alt</kbd> + <kbd>L</kbd></td></tr>
+              <tr><td>Scale to 0.50x / 2.00x</td><td><kbd>Alt</kbd> + <kbd>,</kbd> / <kbd>Alt</kbd> + <kbd>.</kbd></td></tr>
+              <tr><td>Adjust scale by 0.1</td><td><kbd>Alt</kbd> + <kbd>;</kbd> / <kbd>Alt</kbd> + <kbd>-</kbd></td></tr>
+              <tr><td>Reset / Center / Fit width</td><td><kbd>Alt</kbd> + <kbd>0</kbd> / <kbd>C</kbd> / <kbd>W</kbd></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="en-access">
+          <h2>Saving and restoring</h2>
+          <p>DiffPixel saves layer settings, panel settings, and site-level visibility locally on your device. When enabled, the panel returns after reloads and on other pages from the same host.</p>
+          <p>For local <code>file://</code> pages, enable <strong>Allow access to file URLs</strong> on the extension details page in Chrome.</p>
+        </section>
+      </div></article></div>
+</main>
+<footer class="w"><a href="manual.html" data-page="manual.html"><span data-l="ja">マニュアル</span><span data-l="en">Manual</span></a><a href="privacy.html" data-page="privacy.html"><span data-l="ja">プライバシーポリシー</span><span data-l="en">Privacy policy</span></a><a href="https://github.com/RitaStella1128/DiffPixel">GitHub</a><a href="https://ritastella.com"><span data-l="ja">作者のサイト</span><span data-l="en">Maker’s site</span></a><p><span data-l="ja">バージョン 1.2.0</span><span data-l="en">Version 1.2.0</span>　© 2026 DiffPixel</p></footer>
+<script src="site.js?v=1"></script>
+</body>
+</html>
