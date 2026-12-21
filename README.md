@@ -77,6 +77,11 @@ DiffPixel uses a small set of Chrome extension permissions:
 
 ## Release Log
 
+### 1.2.1
+
+- Fixed locked layers catching clicks. The page under a locked layer can be clicked and typed into.
+- Generated the Chrome Web Store release ZIP as `dist/DiffPixel-1.2.1.zip`.
+
 ### 1.2.0
 
 - Redesigned the floating panel: text is 13px or larger, controls are grouped by task, and the light and dark themes share one set of colors.

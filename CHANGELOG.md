@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 - 2026-12-21
+
+- Fixed locked layers catching clicks. The page under a locked layer can be clicked and typed into.
+
 ## 1.2.0 - 2026-12-20
 
 - Redesigned the floating panel: text is 13px or larger, controls are grouped by task, and the light and dark themes share one set of colors.
