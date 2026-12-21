@@ -473,7 +473,8 @@
       this.el.style.opacity      = '1';
       this.el.style.transform    = `translate(${meta.x}px, ${meta.y}px) scale(${meta.scale})`;
       this.el.style.mixBlendMode = cssBlendMode;
-      this.el.style.pointerEvents= meta.locked ? 'none' : 'auto';
+      // content.css sets pointer-events with !important, so a plain inline value would lose to it
+      this.el.style.setProperty('pointer-events', meta.locked ? 'none' : 'auto', 'important');
       this.canvas.style.display  = (cssBlendMode === 'difference' && this.el.style.display !== 'none') ? 'contents' : 'none';
       this.el.style.filter       = 'none';
       if (this.img) {
