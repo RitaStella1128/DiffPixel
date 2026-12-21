@@ -20,6 +20,12 @@ const open=async(host,layers,o={})=>{const k=`dp_${host}.localhost`,p=await c.ne
  p.saved=async f=>{for(let i=0;i<100;i++){const s=await sw.evaluate(async k=>(await chrome.storage.local.get(k+'_state'))[k+'_state'],k);if(f(s))return true;await p.evaluate(()=>new Promise(r=>setTimeout(r,30)))}return false};
  p.names=()=>p.locator('.dp-lname').allTextContents();p.fin=async n=>{ok(n+' エラー無し',!p.errs.length,p.errs.join());await p.close()};return p};
 const jobs=[
+// 固定したレイヤーの下にあるページを、実際に押して確かめる。レイヤーは1枚だけにして、ほかのレイヤーが受け止める場合と区別する
+async()=>{const p=await open('lock',[L('dp-a',{locked:true})]);const b=await p.locator('#own').boundingBox(),x=b.x+b.width/2,y=b.y+b.height/2;
+ const top=()=>p.evaluate(([x,y])=>{const e=document.elementFromPoint(x,y);return e.closest('.dp-layer')?'layer':e.id},[x,y]);
+ same('固定中はクリックが下のページへ届く',await top(),'own');await p.mouse.click(x,y);same('固定中に下の入力欄を押せる',await p.evaluate(()=>document.activeElement?.id),'own');
+ await p.locator('.dp-list-lock').click();same('解除するとレイヤーがクリックを受ける',await top(),'layer');
+ await p.locator('.dp-list-lock').click();same('もう一度固定するとまた届く',await top(),'own');await p.fin('固定とクリック')},
 async()=>{const p=await open('move',[L('dp-a')]),o=async()=>{const s=await p.one();return[s.x,s.y,s.s]};
  const b=(f,d)=>p.locator(`.dp-sb[data-f=${f}][data-d="${d}"]`);
  await b('x',1).click();await b('x',1).click();await b('x',-1).click();await b('y',1).click();await b('y',1).click();await b('y',-1).click();same('X・Yのボタン',await o(),[1,1,1]);
