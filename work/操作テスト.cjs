@@ -1,6 +1,6 @@
-// 使い方: node work/操作テスト.cjs  … site/ を実際に操作して確かめる。1つでも失敗したら終了コード1
+// 使い方: node work/操作テスト.cjs  … docs/ を実際に操作して確かめる。1つでも失敗したら終了コード1
 const {chromium}=require(process.env.PW_PATH||'/Users/Ryusei/.claude/skills/app-product-hp/node_modules/playwright');
-const path=require('path'),U=f=>'file://'+path.join(__dirname,'../site',f).split('/').map(encodeURIComponent).join('/').replace('%23','#');
+const path=require('path'),U=f=>'file://'+path.join(__dirname,'../docs',f).split('/').map(encodeURIComponent).join('/').replace('%23','#');
 let bad=0;const ok=(n,c,d='')=>{if(!c)bad++;console.log(c?'OK':'NG',n,d)};
 const STORE='https://chromewebstore.google.com/detail/eemgphmnhbckaohalcbcamgbpcpnokfh';
 (async()=>{const b=await chromium.launch();

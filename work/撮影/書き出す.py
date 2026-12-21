@@ -1,8 +1,8 @@
-"""撮影/出力2 のPNGを site/img のwebpにする。"""
+"""撮影/出力2 のPNGを docs/img のwebpにする。"""
 from PIL import Image
 import pathlib
 from concurrent.futures import ThreadPoolExecutor as P
-W=pathlib.Path(__file__).resolve().parent; I=W/'出力2'; O=W.parent.parent/'site/img'
+W=pathlib.Path(__file__).resolve().parent; I=W/'出力2'; O=W.parent.parent/'docs/img'
 def go(a):
     src,dst,box=a; m=Image.open(I/src).convert('RGB'); (m.crop(box) if box else m).save(O/dst,lossless=True,method=6)
 J=[]

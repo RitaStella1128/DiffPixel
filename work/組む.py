@@ -1,6 +1,6 @@
-"""site/ のHTMLを組む。文章はこのファイル、マニュアルと規約の本文は docs/ から引き継ぐ。 使い方: python3 work/組む.py"""
+"""docs/ のHTMLを組む。文章はこのファイル、マニュアルと規約の本文は work/元/（旧HP）から引き継ぐ。 使い方: python3 work/組む.py"""
 import re, json, pathlib
-R = pathlib.Path(__file__).resolve().parent.parent; OUT = R/'site'
+R = pathlib.Path(__file__).resolve().parent.parent; OUT = R/'docs'
 STORE = 'https://chromewebstore.google.com/detail/eemgphmnhbckaohalcbcamgbpcpnokfh'
 GH = 'https://github.com/RitaStella1128/DiffPixel'; SITE = 'https://diffpixel.ritastella.com/'
 def pic(n, l, alt, eager=False, cls='', dim=(2880,1360)):
@@ -115,7 +115,7 @@ ld={"@context":"https://schema.org","@type":"SoftwareApplication","name":"DiffPi
 page('index.html',title,desc,home('ja')+'\n'+home('en'),True,'\n<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False)+'</script>')
 
 def article(src, l):
-    s = (R/'docs'/src).read_text(); m = re.search(rf'<div data-lang-panel="{l}"[^>]*>\s*<article[^>]*>(.*?)</article>', s, re.S); a = m.group(1)
+    s = (R/'work/元'/src).read_text(); m = re.search(rf'<div data-lang-panel="{l}"[^>]*>\s*<article[^>]*>(.*?)</article>', s, re.S); a = m.group(1)
     a = re.sub(r'\s*<p class="eyebrow">.*?</p>','',a); a = a.replace(' class="doc-head"','').replace(' class="doc-lead"','').replace(' class="doc-toc"','').replace(' class="doc-note"','').replace(' class="doc-table"','').replace(' class="doc-media"','')
     a = re.sub(r'\s*<p class="doc-links">.*?</p>','',a,flags=re.S); assert a.count('</nav>') == 1
     return a.replace('</nav>','</nav><div>')+'</div>'
@@ -137,6 +137,6 @@ page('manual.html',('マニュアル — DiffPixel','Manual — DiffPixel'),('Di
 strip = lambda a: swap(a.replace(' class="doc-meta"',''),[('1.1.0',json.loads((R/'manifest.json').read_text())['version'])])
 page('privacy.html',('プライバシーポリシー — DiffPixel','Privacy Policy — DiffPixel'),('DiffPixelは個人データを収集、送信、販売、共有しません。画像と設定は端末内に保存されます。','DiffPixel does not collect, transmit, sell, or share personal data. Images and settings stay on your device.'),wrap(strip(article('privacy.html','ja')),strip(article('privacy.html','en'))))
 (OUT/'privacy_ja.html').write_text(f'<!DOCTYPE html>\n<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="0; url=privacy.html#ja"><title>プライバシーポリシー — DiffPixel</title><meta name="description" content="DiffPixelのプライバシーポリシーへ移動します。"><meta name="robots" content="noindex, follow"><link rel="canonical" href="{SITE}privacy.html"><meta property="og:title" content="プライバシーポリシー — DiffPixel"><meta property="og:description" content="DiffPixelのプライバシーポリシーへ移動します。"><meta property="og:image" content="{SITE}img/og.png"><link rel="icon" type="image/png" href="icons/icon32.png"><link rel="stylesheet" href="style.css?v=1"></head><body><main class="sec w"><h1>ページを移動します</h1><p><a href="privacy.html#ja">プライバシーポリシーを開く</a></p></main></body></html>\n')
-sm=(R/'docs/sitemap.xml').read_text(); (OUT/'sitemap.xml').write_text(sm.replace('2026-07-03','2026-12-20'))
-(OUT/'llms.txt').write_text((R/'docs/llms.txt').read_text().replace('overview, features, how it works, FAQ','overview, how it works, panel features, requirements, privacy'))
+sm=(R/'work/元/sitemap.xml').read_text(); (OUT/'sitemap.xml').write_text(sm.replace('2026-07-03','2026-12-20'))
+(OUT/'llms.txt').write_text((R/'work/元/llms.txt').read_text().replace('overview, features, how it works, FAQ','overview, how it works, panel features, requirements, privacy'))
 print('ok')
