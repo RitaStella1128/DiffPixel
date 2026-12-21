@@ -1,4 +1,4 @@
-/* Shared styles for the Chrome Web Store images. Colors, type and copy follow site/style.css. */
+/* Shared styles for the Chrome Web Store images. Colors, type and copy follow docs/style.css. */
 :root{--white:#fff;--ink:#14171f;--blue:#0055cc;--black:#000;--pale:#f2f3f8}
 *{box-sizing:border-box;margin:0}
 body{position:relative;overflow:hidden;background:var(--white);color:var(--ink);font:400 20px/1.6 "LINE Seed JP","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;letter-spacing:.02em}

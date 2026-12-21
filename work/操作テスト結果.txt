@@ -1,15 +1,21 @@
 OK はみ出し無し index.html en 
 OK スマホ上部は2段 index.html en 
-OK はみ出し無し manual.html en 
 OK 文字と押しやすさ index.html en 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
 OK 1文字だけの行なし index.html en 390 
+OK 文字と押しやすさ index.html en 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
+OK 1文字だけの行なし index.html en 1440 
+OK はみ出し無し manual.html en 
 OK スマホ上部は2段 manual.html en 
 OK 文字と押しやすさ manual.html en 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
 OK 1文字だけの行なし manual.html en 390 
-OK 文字と押しやすさ index.html en 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
-OK 1文字だけの行なし index.html en 1440 
 OK 文字と押しやすさ manual.html en 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
 OK 1文字だけの行なし manual.html en 1440 
+OK はみ出し無し index.html ja 
+OK スマホ上部は2段 index.html ja 
+OK 文字と押しやすさ index.html ja 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
+OK 1文字だけの行なし index.html ja 390 
+OK 文字と押しやすさ index.html ja 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
+OK 1文字だけの行なし index.html ja 1440 
 OK はみ出し無し manual.html ja 
 OK 画像 manual.html en {"why":[],"n":7,"ng":[],"ratio":[]}
 OK エラー無し manual.html en 
@@ -18,26 +24,12 @@ OK 文字と押しやすさ manual.html ja 390 最小コントラスト6.62 {"sm
 OK 1文字だけの行なし manual.html ja 390 
 OK 文字と押しやすさ manual.html ja 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
 OK 1文字だけの行なし manual.html ja 1440 
-OK 画像 manual.html ja {"why":[],"n":7,"ng":[],"ratio":[]}
-OK エラー無し manual.html ja 
 OK 画像 index.html en {"why":[],"n":29,"ng":[],"ratio":[]}
 OK エラー無し index.html en 
-OK はみ出し無し index.html ja 
-OK スマホ上部は2段 index.html ja 
-OK 文字と押しやすさ index.html ja 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
-OK 1文字だけの行なし index.html ja 390 
-OK 文字と押しやすさ index.html ja 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
-OK 1文字だけの行なし index.html ja 1440 
+OK 画像 manual.html ja {"why":["diff-ja-pc.webp:The source image cannot be decoded.","add-en-pc.webp:The source image cannot be decoded.","overlay-en-pc.webp:The source image cannot be decoded.","diff-en-pc.webp:The source image cannot be decoded."],"n":7,"ng":[],"ratio":[]}
+OK エラー無し manual.html ja 
 OK 画像 index.html ja {"why":[],"n":29,"ng":[],"ratio":[]}
 OK エラー無し index.html ja 
-OK はみ出し無し privacy.html ja 
-OK スマホ上部は2段 privacy.html ja 
-OK 文字と押しやすさ privacy.html ja 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
-OK 1文字だけの行なし privacy.html ja 390 
-OK 文字と押しやすさ privacy.html ja 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
-OK 1文字だけの行なし privacy.html ja 1440 
-OK 画像 privacy.html ja {"why":[],"n":1,"ng":[],"ratio":[]}
-OK エラー無し privacy.html ja 
 OK はみ出し無し privacy.html en 
 OK スマホ上部は2段 privacy.html en 
 OK 文字と押しやすさ privacy.html en 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
@@ -46,39 +38,47 @@ OK 文字と押しやすさ privacy.html en 1440 最小コントラスト6.62 {"
 OK 1文字だけの行なし privacy.html en 1440 
 OK 画像 privacy.html en {"why":[],"n":1,"ng":[],"ratio":[]}
 OK エラー無し privacy.html en 
-OK ja 最初は重ねる 
 OK en 最初は重ねる 
-OK ja 自動で差分へ 
-OK ja 重ねるを押す 
-OK en 自動で差分へ 
-OK en 重ねるを押す 
-OK ja 差分を押す 
-OK ja 手順4つ 1000,0100,0010,0001
-OK ja 手順 矢印キー 
-OK en 差分を押す 
-OK ja 1pxずつ X −4px10000,X −3px01000,X −2px00100,X −1px00010,X 0px00001,X 0px00001
-OK ja 1pxずつ 矢印キー 
-OK ja 主ボタン3か所 
-OK en 手順4つ 1000,0100,0010,0001
-OK en 手順 矢印キー 
-OK ja ナビ manual.html 
-OK en 1pxずつ X −4px10000,X −3px01000,X −2px00100,X −1px00010,X 0px00001,X 0px00001
-OK en 1pxずつ 矢印キー 
-OK en 主ボタン3か所 
-OK ja ナビ privacy.html 
-OK en ナビ manual.html 
-OK en ナビ privacy.html 
-OK ja ナビ トップ 
-OK en ナビ トップ 
-OK ja→en 切り替え 
-OK en→ja 切り替え 
+OK はみ出し無し privacy.html ja 
+OK スマホ上部は2段 privacy.html ja 
+OK 文字と押しやすさ privacy.html ja 390 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
+OK 1文字だけの行なし privacy.html ja 390 
+OK 文字と押しやすさ privacy.html ja 1440 最小コントラスト6.62 {"small":[],"low":[],"lead":[],"tap":[],"one":[],"min":"6.62"}
+OK 1文字だけの行なし privacy.html ja 1440 
+OK 画像 privacy.html ja {"why":[],"n":1,"ng":[],"ratio":[]}
+OK エラー無し privacy.html ja 
+OK ja 最初は重ねる 
 OK PCの見出しは2行 2,2,2,2
+OK 古いリンク #ja-workflow 
+OK 古いリンク #privacy 
 OK 動きを減らす設定 
 OK 動きを減らす設定でも切り替わる 
 OK JavaScriptなしで読める 
-OK 古いリンク #ja-workflow 
-OK 旧規約ページの転送 
-OK 古いリンク #privacy 
 OK 古いリンク #ja-capabilities 
+OK ja 自動で差分へ 
+OK en 自動で差分へ 
+OK 旧規約ページの転送 
+OK ja 重ねるを押す 
+OK en 重ねるを押す 
 OK 古いリンク manual#ja-shortcuts 
+OK ja 差分を押す 
+OK en 差分を押す 
+OK ja 手順4つ 1000,0100,0010,0001
+OK ja 手順 矢印キー 
+OK en 手順4つ 1000,0100,0010,0001
+OK en 手順 矢印キー 
+OK ja 1pxずつ X −4px10000,X −3px01000,X −2px00100,X −1px00010,X 0px00001,X 0px00001
+OK ja 1pxずつ 矢印キー 
+OK ja 主ボタン3か所 
+OK en 1pxずつ X −4px10000,X −3px01000,X −2px00100,X −1px00010,X 0px00001,X 0px00001
+OK en 1pxずつ 矢印キー 
+OK en 主ボタン3か所 
+OK ja ナビ manual.html 
+OK en ナビ manual.html 
+OK en ナビ privacy.html 
+OK en ナビ トップ 
+OK ja ナビ privacy.html 
+OK ja ナビ トップ 
+OK en→ja 切り替え 
+OK ja→en 切り替え 
 全部OK
